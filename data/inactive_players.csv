@@ -1,0 +1,1234 @@
+player_id,first_name,last_name,jersey_num,team_id,team_city,team_name,team_abbreviation,game_id,gameid,name,namei
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500317,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0042500317,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500317,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500316,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0042500316,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500315,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0042500315,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500315,,,
+203471,Dennis,Schroder,8,1610612739.0,Cleveland,Cavaliers,CLE,0042500304,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500314,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0042500314,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500314,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500313,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500313,,,
+1628368,De'Aaron,Fox,4,1610612759.0,San Antonio,Spurs,SAS,0042500312,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500312,,,
+1628368,De'Aaron,Fox,4,1610612759.0,San Antonio,Spurs,SAS,0042500311,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500311,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500235,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500204,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500224,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500224,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500224,,,
+1628384,OG,Anunoby,8,1610612752.0,New York,Knicks,NYK,0042500214,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500234,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500223,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500223,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500223,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500203,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500233,,,
+1628384,OG,Anunoby,8,1610612752.0,New York,Knicks,NYK,0042500213,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500202,,,
+1629020,Jarred,Vanderbilt,2,1610612747.0,Los Angeles,Lakers,LAL,0042500222,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500222,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500222,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500222,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500232,,,
+203954,Joel,Embiid,21,1610612755.0,Philadelphia,76ers,PHI,0042500212,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500221,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500221,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500221,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500201,,,
+1642868,Carter,Bryant,11,1610612759.0,San Antonio,Spurs,SAS,0042500231,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500231,,,
+1630245,Ayo,Dosunmu,13,1610612750.0,Minnesota,Timberwolves,MIN,0042500231,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500107,,,
+1630532,Franz,Wagner,22,1610612753.0,Orlando,Magic,ORL,0042500107,,,
+1627742,Brandon,Ingram,3,1610612761.0,Toronto,Raptors,TOR,0042500137,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500137,,,
+1627742,Brandon,Ingram,3,1610612761.0,Toronto,Raptors,TOR,0042500136,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500136,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500176,,,
+201142,Kevin,Durant,7,1610612745.0,Houston,Rockets,HOU,0042500176,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500176,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500176,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500106,,,
+1630532,Franz,Wagner,22,1610612753.0,Orlando,Magic,ORL,0042500106,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500106,,,
+203932,Aaron,Gordon,32,1610612743.0,Denver,Nuggets,DEN,0042500166,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500166,,,
+203937,Kyle,Anderson,12,1610612750.0,Minnesota,Timberwolves,MIN,0042500166,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500166,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0042500166,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500126,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500105,,,
+1630532,Franz,Wagner,22,1610612753.0,Orlando,Magic,ORL,0042500105,,,
+1628989,Kevin,Huerter,27,1610612765.0,Detroit,Pistons,DET,0042500105,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500175,,,
+201142,Kevin,Durant,7,1610612745.0,Houston,Rockets,HOU,0042500175,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500175,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500175,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500135,,,
+203081,Damian,Lillard,0,1610612757.0,Portland,Trail Blazers,POR,0042500155,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500125,,,
+1630692,Jordan,Goodwin,23,1610612756.0,Phoenix,Suns,PHX,0042500144,,,
+1631109,Mark,Williams,15,1610612756.0,Phoenix,Suns,PHX,0042500144,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500144,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500144,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500104,,,
+203932,Aaron,Gordon,32,1610612743.0,Denver,Nuggets,DEN,0042500165,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500165,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0042500165,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0042500165,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500174,,,
+201142,Kevin,Durant,7,1610612745.0,Houston,Rockets,HOU,0042500174,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500174,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500174,,,
+203081,Damian,Lillard,0,1610612757.0,Portland,Trail Blazers,POR,0042500154,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500134,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500164,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500103,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500124,,,
+1630692,Jordan,Goodwin,23,1610612756.0,Phoenix,Suns,PHX,0042500143,,,
+1631109,Mark,Williams,15,1610612756.0,Phoenix,Suns,PHX,0042500143,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0042500143,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500143,,,
+1630198,Isaiah,Joe,11,1610612760.0,Oklahoma City,Thunder,OKC,0042500143,,,
+203954,Joel,Embiid,21,1610612755.0,Philadelphia,76ers,PHI,0042500113,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500173,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500173,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500173,,,
+1629162,Jordan,McLaughlin,0,1610612759.0,San Antonio,Spurs,SAS,0042500153,,,
+1641705,Victor,Wembanyama,1,1610612759.0,San Antonio,Spurs,SAS,0042500153,,,
+203081,Damian,Lillard,0,1610612757.0,Portland,Trail Blazers,POR,0042500153,,,
+203932,Aaron,Gordon,32,1610612743.0,Denver,Nuggets,DEN,0042500163,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500163,,,
+1641740,Jaylen,Clark,22,1610612750.0,Minnesota,Timberwolves,MIN,0042500163,,,
+1630545,Terrence,Shannon Jr.,1,1610612750.0,Minnesota,Timberwolves,MIN,0042500163,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500123,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500133,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500102,,,
+1630692,Jordan,Goodwin,23,1610612756.0,Phoenix,Suns,PHX,0042500142,,,
+1631109,Mark,Williams,15,1610612756.0,Phoenix,Suns,PHX,0042500142,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500142,,,
+203954,Joel,Embiid,21,1610612755.0,Philadelphia,76ers,PHI,0042500112,,,
+1629162,Jordan,McLaughlin,0,1610612759.0,San Antonio,Spurs,SAS,0042500152,,,
+203081,Damian,Lillard,0,1610612757.0,Portland,Trail Blazers,POR,0042500152,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500172,,,
+1630559,Austin,Reaves,15,1610612747.0,Los Angeles,Lakers,LAL,0042500172,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500172,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500172,,,
+1630846,Olivier,Sarr,33,1610612739.0,Cleveland,Cavaliers,CLE,0042500132,,,
+1642400,Tristan,Enaruna,21,1610612739.0,Cleveland,Cavaliers,CLE,0042500132,,,
+1642434,Riley,Minix,12,1610612739.0,Cleveland,Cavaliers,CLE,0042500132,,,
+1628418,Thomas,Bryant,3,1610612739.0,Cleveland,Cavaliers,CLE,0042500132,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500132,,,
+1642918,Alijah,Martin,55,1610612761.0,Toronto,Raptors,TOR,0042500132,,,
+1642935,Chucky,Hepburn,24,1610612761.0,Toronto,Raptors,TOR,0042500132,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500162,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500122,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0042500101,,,
+1629162,Jordan,McLaughlin,0,1610612759.0,San Antonio,Spurs,SAS,0042500151,,,
+1631127,Harrison,Ingram,55,1610612759.0,San Antonio,Spurs,SAS,0042500151,,,
+1641801,Emanuel,Miller,14,1610612759.0,San Antonio,Spurs,SAS,0042500151,,,
+1642357,David,Jones Garcia,25,1610612759.0,San Antonio,Spurs,SAS,0042500151,,,
+203081,Damian,Lillard,0,1610612757.0,Portland,Trail Blazers,POR,0042500151,,,
+1631109,Mark,Williams,15,1610612756.0,Phoenix,Suns,PHX,0042500141,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0042500141,,,
+203954,Joel,Embiid,21,1610612755.0,Philadelphia,76ers,PHI,0042500111,,,
+1628418,Thomas,Bryant,3,1610612739.0,Cleveland,Cavaliers,CLE,0042500131,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0042500131,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0042500171,,,
+1630559,Austin,Reaves,15,1610612747.0,Los Angeles,Lakers,LAL,0042500171,,,
+203500,Steven,Adams,12,1610612745.0,Houston,Rockets,HOU,0042500171,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0042500171,,,
+1631212,Peyton,Watson,8,1610612743.0,Denver,Nuggets,DEN,0042500161,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0042500121,,,
+1631216,Caleb,Houstan,33,1610612737.0,Atlanta,Hawks,ATL,0022500423,,,
+1642013,Malik,Williams,35,1610612737.0,Atlanta,Hawks,ATL,0022500423,,,
+1642365,Nikola,Djurisic,22,1610612737.0,Atlanta,Hawks,ATL,0022500423,,,
+1642368,N'Faly,Dante,12,1610612737.0,Atlanta,Hawks,ATL,0022500423,,,
+1642947,Eli John,Ndiaye,30,1610612737.0,Atlanta,Hawks,ATL,0022500423,,,
+1626179,Terry,Rozier,2,1610612748.0,Miami,Heat,MIA,0022500423,,,
+1642443,Jahmir,Young,17,1610612748.0,Miami,Heat,MIA,0022500423,,,
+1642884,Vladislav,Goldin,50,1610612748.0,Miami,Heat,MIA,0022500423,,,
+1627832,Fred,VanVleet,5,1610612745.0,Houston,Rockets,HOU,0022500001,,,
+1642384,Isaiah,Crawford,24,1610612745.0,Houston,Rockets,HOU,0022500001,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+1629026,Kenrich,Williams,34,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+1630198,Isaiah,Joe,11,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+1642260,Nikola,Topic,44,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+1642382,Branden,Carlson,15,1610612760.0,Oklahoma City,Thunder,OKC,0022500001,,,
+2544,LeBron,James,23,1610612747.0,Los Angeles,Lakers,LAL,0022500002,,,
+1628467,Maxi,Kleber,14,1610612747.0,Los Angeles,Lakers,LAL,0022500002,,,
+1641733,Nick,Smith Jr.,20,1610612747.0,Los Angeles,Lakers,LAL,0022500002,,,
+1642876,Adou,Thiero,1,1610612747.0,Los Angeles,Lakers,LAL,0022500002,,,
+1643024,Chris,Manon,30,1610612747.0,Los Angeles,Lakers,LAL,0022500002,,,
+1642893,Alex,Toohey,22,1610612744.0,Golden State,Warriors,GSW,0022500002,,,
+1642050,Jackson,Rowe,44,1610612744.0,Golden State,Warriors,GSW,0022500002,,,
+1629001,De'Anthony,Melton,8,1610612744.0,Golden State,Warriors,GSW,0022500002,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022500002,,,
+1643589,Tyler,Nickel,55,1610612752.0,New York,Knicks,NYK,0022600253,,,
+1643022,Jaden,Akins,14,1610612752.0,New York,Knicks,NYK,0022600253,,,
+1642261,Dalton,Knecht,1,1610612752.0,New York,Knicks,NYK,0022600253,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600253,,,
+1641869,Malachi,Smith,18,1610612761.0,Toronto,Raptors,TOR,0022600253,,,
+1641755,Kevin,McCullar Jr.,11,1610612761.0,Toronto,Raptors,TOR,0022600253,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600253,,,
+1642949,Yanic Konan,Niederhauser,14,1610612746.0,LA,Clippers,LAC,0022600257,,,
+1641757,Jordan,Miller,22,1610612746.0,LA,Clippers,LAC,0022600257,,,
+1629618,Jalen,Pickett,21,1610612746.0,LA,Clippers,LAC,0022600257,,,
+1627742,Brandon,Ingram,7,1610612746.0,LA,Clippers,LAC,0022600257,,,
+203078,Bradley,Beal,3,1610612746.0,LA,Clippers,LAC,0022600257,,,
+1641723,Kobe,Bufkin,0,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+1631127,Harrison,Ingram,0,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+1629637,Jaxson,Hayes,11,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+1628374,Lauri,Markkanen,23,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600257,,,
+1642389,Zyon,Pullin,15,1610612750.0,Minnesota,Timberwolves,MIN,0022600254,,,
+1641780,Johni,Broome,22,1610612750.0,Minnesota,Timberwolves,MIN,0022600254,,,
+1641740,Jaylen,Clark,7,1610612750.0,Minnesota,Timberwolves,MIN,0022600254,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0022600254,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0022600254,,,
+1642959,Chris,Youngblood,11,1610612757.0,Portland,Trail Blazers,POR,0022600254,,,
+1631101,Shaedon,Sharpe,17,1610612757.0,Portland,Trail Blazers,POR,0022600254,,,
+1630249,Vit,Krejci,27,1610612757.0,Portland,Trail Blazers,POR,0022600254,,,
+1629630,Ja,Morant,1,1610612757.0,Portland,Trail Blazers,POR,0022600254,,,
+1643573,Kylan,Boswell,18,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1643419,Hannes,Steinbach,22,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1642851,Kon,Knueppel,7,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1642369,Michael,Ajayi,10,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1641790,PJ,Hall,16,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1628960,Grayson,Allen,8,1610612766.0,Charlotte,Hornets,CHA,0022600256,,,
+1643024,Chris,Manon,30,1610612747.0,Los Angeles,Lakers,LAL,0022600256,,,
+1641751,Arthur,Kaluma,47,1610612747.0,Los Angeles,Lakers,LAL,0022600256,,,
+1631117,Walker,Kessler,14,1610612747.0,Los Angeles,Lakers,LAL,0022600256,,,
+1630559,Austin,Reaves,15,1610612747.0,Los Angeles,Lakers,LAL,0022600256,,,
+1642948,Ryan,Nembhard,9,1610612743.0,Denver,Nuggets,DEN,0022600252,,,
+1641747,DaRon,Holmes II,14,1610612743.0,Denver,Nuggets,DEN,0022600252,,,
+1641715,Cam,Whitmore,0,1610612743.0,Denver,Nuggets,DEN,0022600252,,,
+1631124,Julian,Strawther,1,1610612743.0,Denver,Nuggets,DEN,0022600252,,,
+1631166,Drew,Timme,2,1610612756.0,Phoenix,Suns,PHX,0022600252,,,
+1631109,Mark,Williams,25,1610612756.0,Phoenix,Suns,PHX,0022600252,,,
+1643563,Richie,Saunders,5,1610612763.0,Memphis,Grizzlies,MEM,0022600247,,,
+1641713,GG,Jackson,45,1610612763.0,Memphis,Grizzlies,MEM,0022600247,,,
+1630590,Scotty,Pippen Jr.,1,1610612763.0,Memphis,Grizzlies,MEM,0022600247,,,
+1630191,Isaiah,Stewart,28,1610612763.0,Memphis,Grizzlies,MEM,0022600247,,,
+1629660,Ty,Jerome,2,1610612763.0,Memphis,Grizzlies,MEM,0022600247,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600247,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600247,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600247,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600247,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600247,,,
+1642269,Devin,Carter,99,1610612738.0,Boston,Celtics,BOS,0022600245,,,
+1629674,Neemias,Queta,88,1610612738.0,Boston,Celtics,BOS,0022600245,,,
+1643593,Izaiyah,Nelson,25,1610612753.0,Orlando,Magic,ORL,0022600245,,,
+1642869,Noah,Penda,93,1610612753.0,Orlando,Magic,ORL,0022600245,,,
+1631094,Paolo,Banchero,5,1610612753.0,Orlando,Magic,ORL,0022600245,,,
+1630658,Colin,Castleton,14,1610612753.0,Orlando,Magic,ORL,0022600245,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0022600245,,,
+1643637,Jaylin,Sellers,22,1610612741.0,Chicago,Bulls,CHI,0022600246,,,
+1643591,Tobe,Awaka,19,1610612741.0,Chicago,Bulls,CHI,0022600246,,,
+1643410,Caleb,Wilson,8,1610612741.0,Chicago,Bulls,CHI,0022600246,,,
+1631115,Orlando,Robinson,0,1610612741.0,Chicago,Bulls,CHI,0022600246,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600246,,,
+1642281,Jaylon,Tyson,20,1610612739.0,Cleveland,Cavaliers,CLE,0022600246,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600246,,,
+1630596,Evan,Mobley,4,1610612739.0,Cleveland,Cavaliers,CLE,0022600246,,,
+1630241,Sam,Merrill,5,1610612739.0,Cleveland,Cavaliers,CLE,0022600246,,,
+1642911,Rocco,Zikarsky,44,1610612750.0,Minnesota,Timberwolves,MIN,0022600250,,,
+1641780,Johni,Broome,22,1610612750.0,Minnesota,Timberwolves,MIN,0022600250,,,
+1641740,Jaylen,Clark,7,1610612750.0,Minnesota,Timberwolves,MIN,0022600250,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0022600250,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0022600250,,,
+1642959,Chris,Youngblood,11,1610612757.0,Portland,Trail Blazers,POR,0022600250,,,
+1631101,Shaedon,Sharpe,17,1610612757.0,Portland,Trail Blazers,POR,0022600250,,,
+1630249,Vit,Krejci,27,1610612757.0,Portland,Trail Blazers,POR,0022600250,,,
+1629630,Ja,Morant,1,1610612757.0,Portland,Trail Blazers,POR,0022600250,,,
+1631121,Bryce,McGowens,11,1610612740.0,New Orleans,Pelicans,NOP,0022600251,,,
+1631097,Bennedict,Mathurin,24,1610612740.0,New Orleans,Pelicans,NOP,0022600251,,,
+1630570,Trendon,Watford,9,1610612740.0,New Orleans,Pelicans,NOP,0022600251,,,
+1630530,Trey,Murphy III,25,1610612740.0,New Orleans,Pelicans,NOP,0022600251,,,
+1627749,Dejounte,Murray,5,1610612740.0,New Orleans,Pelicans,NOP,0022600251,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022600251,,,
+1630314,Brandon,Williams,12,1610612744.0,Golden State,Warriors,GSW,0022600251,,,
+204001,Kristaps,Porzingis,7,1610612744.0,Golden State,Warriors,GSW,0022600251,,,
+202710,Jimmy,Butler III,10,1610612744.0,Golden State,Warriors,GSW,0022600251,,,
+201939,Stephen,Curry,30,1610612744.0,Golden State,Warriors,GSW,0022600251,,,
+1643589,Tyler,Nickel,55,1610612752.0,New York,Knicks,NYK,0022600241,,,
+1643022,Jaden,Akins,14,1610612752.0,New York,Knicks,NYK,0022600241,,,
+1642261,Dalton,Knecht,1,1610612752.0,New York,Knicks,NYK,0022600241,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600241,,,
+1641869,Malachi,Smith,18,1610612761.0,Toronto,Raptors,TOR,0022600241,,,
+1641755,Kevin,McCullar Jr.,11,1610612761.0,Toronto,Raptors,TOR,0022600241,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600241,,,
+1643568,Nick,Martinelli,12,1610612746.0,LA,Clippers,LAC,0022600238,,,
+1642949,Yanic Konan,Niederhauser,14,1610612746.0,LA,Clippers,LAC,0022600238,,,
+1641757,Jordan,Miller,22,1610612746.0,LA,Clippers,LAC,0022600238,,,
+1627742,Brandon,Ingram,7,1610612746.0,LA,Clippers,LAC,0022600238,,,
+203078,Bradley,Beal,3,1610612746.0,LA,Clippers,LAC,0022600238,,,
+1643573,Kylan,Boswell,18,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+1643419,Hannes,Steinbach,22,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+1642851,Kon,Knueppel,7,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+1642369,Michael,Ajayi,10,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+1641790,PJ,Hall,16,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+203471,Dennis,Schroder,17,1610612766.0,Charlotte,Hornets,CHA,0022600238,,,
+1641737,Adem,Bona,30,1610612755.0,Philadelphia,76ers,PHI,0022600236,,,
+1641712,Rayan,Rupert,12,1610612755.0,Philadelphia,76ers,PHI,0022600236,,,
+1631230,Dominick,Barlow,25,1610612755.0,Philadelphia,76ers,PHI,0022600236,,,
+1630574,Ariel,Hukporti,55,1610612755.0,Philadelphia,76ers,PHI,0022600236,,,
+203954,Joel,Embiid,21,1610612755.0,Philadelphia,76ers,PHI,0022600236,,,
+1642277,Johnny,Furphy,12,1610612754.0,Indiana,Pacers,IND,0022600236,,,
+1641767,Ben,Sheppard,26,1610612754.0,Indiana,Pacers,IND,0022600236,,,
+1630169,Tyrese,Haliburton,0,1610612754.0,Indiana,Pacers,IND,0022600236,,,
+1629614,Andrew,Nembhard,2,1610612754.0,Indiana,Pacers,IND,0022600236,,,
+1643721,Carson,Cooper,20,1610612747.0,Los Angeles,Lakers,LAL,0022600237,,,
+1643418,Cameron,Carr,43,1610612747.0,Los Angeles,Lakers,LAL,0022600237,,,
+1641751,Arthur,Kaluma,47,1610612747.0,Los Angeles,Lakers,LAL,0022600237,,,
+1630559,Austin,Reaves,15,1610612747.0,Los Angeles,Lakers,LAL,0022600237,,,
+1631166,Drew,Timme,2,1610612756.0,Phoenix,Suns,PHX,0022600237,,,
+1631109,Mark,Williams,25,1610612756.0,Phoenix,Suns,PHX,0022600237,,,
+1642881,Bogoljub,Markovic,23,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1642880,Kam,Jones,19,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1642504,Cormac,Ryan,30,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1631250,Pete,Nance,35,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1631172,Ousmane,Dieng,21,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1631157,Ryan,Rollins,13,1610612749.0,Milwaukee,Bucks,MIL,0022600243,,,
+1643539,Henri,Veesaar,13,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1642933,Keshon,Gilbert,0,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1642854,Asa,Newell,14,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1631243,Mouhamed,Gueye,18,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1630592,Jalen,Wilson,22,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0022600243,,,
+1643595,Quadir,Copeland,25,1610612745.0,Houston,Rockets,HOU,0022600242,,,
+1641763,Julian,Phillips,3,1610612745.0,Houston,Rockets,HOU,0022600242,,,
+203991,Clint,Capela,30,1610612745.0,Houston,Rockets,HOU,0022600242,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1642848,Tre,Johnson,12,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600242,,,
+1642873,Amari,Williams,77,1610612738.0,Boston,Celtics,BOS,0022600240,,,
+1641759,Dillon,Mitchell,20,1610612738.0,Boston,Celtics,BOS,0022600240,,,
+1643547,Sergio,de Larrea,55,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+1641844,Tarik,Biberovic,13,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+1641726,Dereck,Lively II,2,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+1631108,Max,Christie,0,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+1630583,Santi,Aldama,34,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+202681,Kyrie,Irving,11,1610612742.0,Dallas,Mavericks,DAL,0022600240,,,
+1642951,Sean,Pedulla,3,1610612758.0,Sacramento,Kings,SAC,0022600244,,,
+1642875,Maxime,Raynaud,42,1610612758.0,Sacramento,Kings,SAC,0022600244,,,
+1642367,Jonathan,Mogbo,22,1610612758.0,Sacramento,Kings,SAC,0022600244,,,
+1630173,Precious,Achiuwa,9,1610612758.0,Sacramento,Kings,SAC,0022600244,,,
+1627732,Ben,Simmons,25,1610612758.0,Sacramento,Kings,SAC,0022600244,,,
+1643717,Josh,Dix,21,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1641717,Cason,Wallace,22,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1631119,Jaylin,Williams,6,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1631096,Chet,Holmgren,7,1610612760.0,Oklahoma City,Thunder,OKC,0022600244,,,
+1641725,Trey,Alexander,15,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+1641723,Kobe,Bufkin,0,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+1631127,Harrison,Ingram,0,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+1628374,Lauri,Markkanen,23,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600239,,,
+1643576,Maliq,Brown,15,1610612759.0,San Antonio,Spurs,SAS,0022600239,,,
+1643551,Ja'Kobi,Gillespie,17,1610612759.0,San Antonio,Spurs,SAS,0022600239,,,
+1643519,Jayden,Quaintance,22,1610612759.0,San Antonio,Spurs,SAS,0022600239,,,
+1628368,De'Aaron,Fox,4,1610612759.0,San Antonio,Spurs,SAS,0022600239,,,
+202699,Tobias,Harris,23,1610612759.0,San Antonio,Spurs,SAS,0022600239,,,
+1642884,Vladislav,Goldin,50,1610612748.0,Miami,Heat,MIA,0022600233,,,
+1641796,Pelle,Larsson,9,1610612748.0,Miami,Heat,MIA,0022600233,,,
+1643536,Ebuka,Okorie,23,1610612765.0,Detroit,Pistons,DET,0022600233,,,
+1642404,Chaz,Lanier,8,1610612765.0,Detroit,Pistons,DET,0022600233,,,
+1642391,Ugonna,Onyenso,34,1610612765.0,Detroit,Pistons,DET,0022600233,,,
+1631105,Jalen,Duren,0,1610612765.0,Detroit,Pistons,DET,0022600233,,,
+1630198,Isaiah,Joe,17,1610612765.0,Detroit,Pistons,DET,0022600233,,,
+1643563,Richie,Saunders,5,1610612763.0,Memphis,Grizzlies,MEM,0022600234,,,
+1642366,Quinten,Post,41,1610612763.0,Memphis,Grizzlies,MEM,0022600234,,,
+1630590,Scotty,Pippen Jr.,1,1610612763.0,Memphis,Grizzlies,MEM,0022600234,,,
+1629660,Ty,Jerome,2,1610612763.0,Memphis,Grizzlies,MEM,0022600234,,,
+203924,Jerami,Grant,3,1610612763.0,Memphis,Grizzlies,MEM,0022600234,,,
+1643548,Tyler,Bilodeau,34,1610612751.0,Brooklyn,Nets,BKN,0022600234,,,
+1643538,Joshua,Jefferson,9,1610612751.0,Brooklyn,Nets,BKN,0022600234,,,
+1642879,Ben,Saraf,77,1610612751.0,Brooklyn,Nets,BKN,0022600234,,,
+1641761,Grant,Nelson,16,1610612751.0,Brooklyn,Nets,BKN,0022600234,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+1630596,Evan,Mobley,4,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+1630241,Sam,Merrill,5,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+1628378,Donovan,Mitchell,45,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+201935,James,Harden,1,1610612739.0,Cleveland,Cavaliers,CLE,0022600232,,,
+1643547,Sergio,de Larrea,55,1610612742.0,Dallas,Mavericks,DAL,0022600232,,,
+1641844,Tarik,Biberovic,13,1610612742.0,Dallas,Mavericks,DAL,0022600232,,,
+1641726,Dereck,Lively II,2,1610612742.0,Dallas,Mavericks,DAL,0022600232,,,
+1631108,Max,Christie,0,1610612742.0,Dallas,Mavericks,DAL,0022600232,,,
+1643637,Jaylin,Sellers,22,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1643591,Tobe,Awaka,19,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1643517,Dailyn,Swain,5,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1643410,Caleb,Wilson,8,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1630188,Jalen,Smith,25,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1629651,Nic,Claxton,9,1610612741.0,Chicago,Bulls,CHI,0022600235,,,
+1641780,Johni,Broome,12,1610612750.0,Minnesota,Timberwolves,MIN,0022600235,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0022600235,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0022600235,,,
+1642948,Ryan,Nembhard,9,1610612743.0,Denver,Nuggets,DEN,0022600231,,,
+1641747,DaRon,Holmes II,14,1610612743.0,Denver,Nuggets,DEN,0022600231,,,
+1641715,Cam,Whitmore,0,1610612743.0,Denver,Nuggets,DEN,0022600231,,,
+1631124,Julian,Strawther,1,1610612743.0,Denver,Nuggets,DEN,0022600231,,,
+1631121,Bryce,McGowens,11,1610612740.0,New Orleans,Pelicans,NOP,0022600231,,,
+1631097,Bennedict,Mathurin,24,1610612740.0,New Orleans,Pelicans,NOP,0022600231,,,
+1630570,Trendon,Watford,9,1610612740.0,New Orleans,Pelicans,NOP,0022600231,,,
+1630530,Trey,Murphy III,25,1610612740.0,New Orleans,Pelicans,NOP,0022600231,,,
+1627749,Dejounte,Murray,5,1610612740.0,New Orleans,Pelicans,NOP,0022600231,,,
+1643563,Richie,Saunders,5,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1643510,Karim,Lopez,35,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1642942,Jahmai,Mashack,21,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1642366,Quinten,Post,41,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1641744,Zach,Edey,14,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1630590,Scotty,Pippen Jr.,1,1610612763.0,Memphis,Grizzlies,MEM,0022600038,,,
+1642274,Yves,Missi,21,1610612740.0,New Orleans,Pelicans,NOP,0022600038,,,
+1631121,Bryce,McGowens,11,1610612740.0,New Orleans,Pelicans,NOP,0022600038,,,
+1630570,Trendon,Watford,9,1610612740.0,New Orleans,Pelicans,NOP,0022600038,,,
+1630530,Trey,Murphy III,25,1610612740.0,New Orleans,Pelicans,NOP,0022600038,,,
+1627749,Dejounte,Murray,5,1610612740.0,New Orleans,Pelicans,NOP,0022600038,,,
+1642951,Sean,Pedulla,3,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1642875,Maxime,Raynaud,42,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1642367,Jonathan,Mogbo,22,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1642284,Alex,Karaban,33,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1630173,Precious,Achiuwa,9,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1627732,Ben,Simmons,25,1610612758.0,Sacramento,Kings,SAC,0022600041,,,
+1642959,Chris,Youngblood,11,1610612757.0,Portland,Trail Blazers,POR,0022600041,,,
+1631101,Shaedon,Sharpe,17,1610612757.0,Portland,Trail Blazers,POR,0022600041,,,
+1630249,Vit,Krejci,27,1610612757.0,Portland,Trail Blazers,POR,0022600041,,,
+1629630,Ja,Morant,1,1610612757.0,Portland,Trail Blazers,POR,0022600041,,,
+1643576,Maliq,Brown,15,1610612759.0,San Antonio,Spurs,SAS,0022600040,,,
+1643551,Ja'Kobi,Gillespie,17,1610612759.0,San Antonio,Spurs,SAS,0022600040,,,
+1643519,Jayden,Quaintance,22,1610612759.0,San Antonio,Spurs,SAS,0022600040,,,
+1642357,David,Jones Garcia,25,1610612759.0,San Antonio,Spurs,SAS,0022600040,,,
+202699,Tobias,Harris,23,1610612759.0,San Antonio,Spurs,SAS,0022600040,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022600040,,,
+1630314,Brandon,Williams,12,1610612744.0,Golden State,Warriors,GSW,0022600040,,,
+204001,Kristaps,Porzingis,7,1610612744.0,Golden State,Warriors,GSW,0022600040,,,
+202710,Jimmy,Butler III,10,1610612744.0,Golden State,Warriors,GSW,0022600040,,,
+201939,Stephen,Curry,30,1610612744.0,Golden State,Warriors,GSW,0022600040,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600036,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600036,,,
+1631215,Khalifa,Diop,18,1610612739.0,Cleveland,Cavaliers,CLE,0022600036,,,
+1630596,Evan,Mobley,4,1610612739.0,Cleveland,Cavaliers,CLE,0022600036,,,
+1630241,Sam,Merrill,5,1610612739.0,Cleveland,Cavaliers,CLE,0022600036,,,
+1642884,Vladislav,Goldin,50,1610612748.0,Miami,Heat,MIA,0022600036,,,
+1641796,Pelle,Larsson,9,1610612748.0,Miami,Heat,MIA,0022600036,,,
+1643589,Tyler,Nickel,55,1610612752.0,New York,Knicks,NYK,0022600034,,,
+1643022,Jaden,Akins,14,1610612752.0,New York,Knicks,NYK,0022600034,,,
+1642261,Dalton,Knecht,1,1610612752.0,New York,Knicks,NYK,0022600034,,,
+1643552,Braden,Smith,3,1610612754.0,Indiana,Pacers,IND,0022600034,,,
+1642277,Johnny,Furphy,12,1610612754.0,Indiana,Pacers,IND,0022600034,,,
+1641767,Ben,Sheppard,26,1610612754.0,Indiana,Pacers,IND,0022600034,,,
+1641738,Kobe,Brown,24,1610612754.0,Indiana,Pacers,IND,0022600034,,,
+1630169,Tyrese,Haliburton,0,1610612754.0,Indiana,Pacers,IND,0022600034,,,
+1643568,Nick,Martinelli,12,1610612746.0,LA,Clippers,LAC,0022600042,,,
+1642949,Yanic Konan,Niederhauser,14,1610612746.0,LA,Clippers,LAC,0022600042,,,
+1641757,Jordan,Miller,22,1610612746.0,LA,Clippers,LAC,0022600042,,,
+1627742,Brandon,Ingram,7,1610612746.0,LA,Clippers,LAC,0022600042,,,
+203078,Bradley,Beal,3,1610612746.0,LA,Clippers,LAC,0022600042,,,
+1642877,Micah,Peavy,16,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1641717,Cason,Wallace,22,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1631119,Jaylin,Williams,6,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1631096,Chet,Holmgren,7,1610612760.0,Oklahoma City,Thunder,OKC,0022600042,,,
+1642880,Kam,Jones,19,1610612749.0,Milwaukee,Bucks,MIL,0022600035,,,
+1642504,Cormac,Ryan,30,1610612749.0,Milwaukee,Bucks,MIL,0022600035,,,
+1631250,Pete,Nance,35,1610612749.0,Milwaukee,Bucks,MIL,0022600035,,,
+1643593,Izaiyah,Nelson,25,1610612753.0,Orlando,Magic,ORL,0022600035,,,
+1642869,Noah,Penda,93,1610612753.0,Orlando,Magic,ORL,0022600035,,,
+1631094,Paolo,Banchero,5,1610612753.0,Orlando,Magic,ORL,0022600035,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0022600035,,,
+1643637,Jaylin,Sellers,22,1610612741.0,Chicago,Bulls,CHI,0022600037,,,
+1643591,Tobe,Awaka,19,1610612741.0,Chicago,Bulls,CHI,0022600037,,,
+1643517,Dailyn,Swain,5,1610612741.0,Chicago,Bulls,CHI,0022600037,,,
+1643410,Caleb,Wilson,8,1610612741.0,Chicago,Bulls,CHI,0022600037,,,
+1643539,Henri,Veesaar,13,1610612737.0,Atlanta,Hawks,ATL,0022600037,,,
+1642933,Keshon,Gilbert,0,1610612737.0,Atlanta,Hawks,ATL,0022600037,,,
+1642854,Asa,Newell,14,1610612737.0,Atlanta,Hawks,ATL,0022600037,,,
+1631243,Mouhamed,Gueye,18,1610612737.0,Atlanta,Hawks,ATL,0022600037,,,
+1630592,Jalen,Wilson,22,1610612737.0,Atlanta,Hawks,ATL,0022600037,,,
+1641725,Trey,Alexander,15,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+1641723,Kobe,Bufkin,0,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+1631127,Harrison,Ingram,0,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+1628374,Lauri,Markkanen,23,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600039,,,
+1643595,Quadir,Copeland,25,1610612745.0,Houston,Rockets,HOU,0022600039,,,
+1641763,Julian,Phillips,3,1610612745.0,Houston,Rockets,HOU,0022600039,,,
+1643547,Sergio,de Larrea,55,1610612742.0,Dallas,Mavericks,DAL,0022600229,,,
+1641844,Tarik,Biberovic,13,1610612742.0,Dallas,Mavericks,DAL,0022600229,,,
+1641726,Dereck,Lively II,2,1610612742.0,Dallas,Mavericks,DAL,0022600229,,,
+1642911,Rocco,Zikarsky,44,1610612750.0,Minnesota,Timberwolves,MIN,0022600229,,,
+1642389,Zyon,Pullin,15,1610612750.0,Minnesota,Timberwolves,MIN,0022600229,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0022600229,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0022600229,,,
+1643573,Kylan,Boswell,18,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+1643419,Hannes,Steinbach,22,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+1642851,Kon,Knueppel,7,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+1642369,Michael,Ajayi,10,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+1641706,Brandon,Miller,24,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+203471,Dennis,Schroder,17,1610612766.0,Charlotte,Hornets,CHA,0022600230,,,
+1631166,Drew,Timme,2,1610612756.0,Phoenix,Suns,PHX,0022600230,,,
+1631109,Mark,Williams,25,1610612756.0,Phoenix,Suns,PHX,0022600230,,,
+1630311,Pat,Spencer,61,1610612756.0,Phoenix,Suns,PHX,0022600230,,,
+1643536,Ebuka,Okorie,23,1610612765.0,Detroit,Pistons,DET,0022600228,,,
+1642404,Chaz,Lanier,8,1610612765.0,Detroit,Pistons,DET,0022600228,,,
+1642391,Ugonna,Onyenso,34,1610612765.0,Detroit,Pistons,DET,0022600228,,,
+1631105,Jalen,Duren,0,1610612765.0,Detroit,Pistons,DET,0022600228,,,
+1630198,Isaiah,Joe,17,1610612765.0,Detroit,Pistons,DET,0022600228,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600228,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600228,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600228,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600228,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600228,,,
+1641737,Adem,Bona,30,1610612755.0,Philadelphia,76ers,PHI,0022600227,,,
+1631230,Dominick,Barlow,25,1610612755.0,Philadelphia,76ers,PHI,0022600227,,,
+1630574,Ariel,Hukporti,55,1610612755.0,Philadelphia,76ers,PHI,0022600227,,,
+2544,LeBron,James,23,1610612755.0,Philadelphia,76ers,PHI,0022600227,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600227,,,
+1641755,Kevin,McCullar Jr.,11,1610612761.0,Toronto,Raptors,TOR,0022600227,,,
+1631218,Trayce,Jackson-Davis,32,1610612761.0,Toronto,Raptors,TOR,0022600227,,,
+1630567,Scottie,Barnes,4,1610612761.0,Toronto,Raptors,TOR,0022600227,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600227,,,
+1643548,Tyler,Bilodeau,34,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1643538,Joshua,Jefferson,9,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1643414,Mikel,Brown Jr.,0,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1642879,Ben,Saraf,77,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1642849,Nolan,Traore,10,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1641761,Grant,Nelson,16,1610612751.0,Brooklyn,Nets,BKN,0022600223,,,
+1643738,Malik,Dia,8,1610612740.0,New Orleans,Pelicans,NOP,0022600223,,,
+1642274,Yves,Missi,21,1610612740.0,New Orleans,Pelicans,NOP,0022600223,,,
+1631097,Bennedict,Mathurin,24,1610612740.0,New Orleans,Pelicans,NOP,0022600223,,,
+1630570,Trendon,Watford,9,1610612740.0,New Orleans,Pelicans,NOP,0022600223,,,
+1630530,Trey,Murphy III,25,1610612740.0,New Orleans,Pelicans,NOP,0022600223,,,
+1642277,Johnny,Furphy,12,1610612754.0,Indiana,Pacers,IND,0022600217,,,
+1641767,Ben,Sheppard,26,1610612754.0,Indiana,Pacers,IND,0022600217,,,
+1641738,Kobe,Brown,24,1610612754.0,Indiana,Pacers,IND,0022600217,,,
+1630169,Tyrese,Haliburton,0,1610612754.0,Indiana,Pacers,IND,0022600217,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600217,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600217,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600217,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600217,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600217,,,
+1643591,Tobe,Awaka,19,1610612741.0,Chicago,Bulls,CHI,0022600220,,,
+1643517,Dailyn,Swain,5,1610612741.0,Chicago,Bulls,CHI,0022600220,,,
+1626181,Norman,Powell,24,1610612741.0,Chicago,Bulls,CHI,0022600220,,,
+1643576,Maliq,Brown,15,1610612759.0,San Antonio,Spurs,SAS,0022600220,,,
+1643551,Ja'Kobi,Gillespie,17,1610612759.0,San Antonio,Spurs,SAS,0022600220,,,
+1643519,Jayden,Quaintance,22,1610612759.0,San Antonio,Spurs,SAS,0022600220,,,
+1630170,Devin,Vassell,24,1610612759.0,San Antonio,Spurs,SAS,0022600220,,,
+202699,Tobias,Harris,23,1610612759.0,San Antonio,Spurs,SAS,0022600220,,,
+1643595,Quadir,Copeland,25,1610612745.0,Houston,Rockets,HOU,0022600225,,,
+1641763,Julian,Phillips,3,1610612745.0,Houston,Rockets,HOU,0022600225,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022600225,,,
+1630314,Brandon,Williams,12,1610612744.0,Golden State,Warriors,GSW,0022600225,,,
+1627780,Gary,Payton II,0,1610612744.0,Golden State,Warriors,GSW,0022600225,,,
+204001,Kristaps,Porzingis,7,1610612744.0,Golden State,Warriors,GSW,0022600225,,,
+202710,Jimmy,Butler III,10,1610612744.0,Golden State,Warriors,GSW,0022600225,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1642349,Ajay,Mitchell,25,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1642260,Nikola,Topic,44,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1641717,Cason,Wallace,22,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1631119,Jaylin,Williams,6,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1631096,Chet,Holmgren,7,1610612760.0,Oklahoma City,Thunder,OKC,0022600226,,,
+1642959,Chris,Youngblood,11,1610612757.0,Portland,Trail Blazers,POR,0022600226,,,
+1631101,Shaedon,Sharpe,17,1610612757.0,Portland,Trail Blazers,POR,0022600226,,,
+1630249,Vit,Krejci,27,1610612757.0,Portland,Trail Blazers,POR,0022600226,,,
+1629630,Ja,Morant,1,1610612757.0,Portland,Trail Blazers,POR,0022600226,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600218,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600218,,,
+1631215,Khalifa,Diop,18,1610612739.0,Cleveland,Cavaliers,CLE,0022600218,,,
+1630241,Sam,Merrill,5,1610612739.0,Cleveland,Cavaliers,CLE,0022600218,,,
+1643589,Tyler,Nickel,55,1610612752.0,New York,Knicks,NYK,0022600218,,,
+1643022,Jaden,Akins,14,1610612752.0,New York,Knicks,NYK,0022600218,,,
+1642261,Dalton,Knecht,1,1610612752.0,New York,Knicks,NYK,0022600218,,,
+1643563,Richie,Saunders,5,1610612763.0,Memphis,Grizzlies,MEM,0022600221,,,
+1642366,Quinten,Post,41,1610612763.0,Memphis,Grizzlies,MEM,0022600221,,,
+1630590,Scotty,Pippen Jr.,1,1610612763.0,Memphis,Grizzlies,MEM,0022600221,,,
+1642948,Ryan,Nembhard,9,1610612743.0,Denver,Nuggets,DEN,0022600221,,,
+1641715,Cam,Whitmore,0,1610612743.0,Denver,Nuggets,DEN,0022600221,,,
+1631124,Julian,Strawther,1,1610612743.0,Denver,Nuggets,DEN,0022600221,,,
+1642873,Amari,Williams,77,1610612738.0,Boston,Celtics,BOS,0022600219,,,
+1642269,Devin,Carter,99,1610612738.0,Boston,Celtics,BOS,0022600219,,,
+202331,Paul,George,13,1610612738.0,Boston,Celtics,BOS,0022600219,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600219,,,
+1641869,Malachi,Smith,18,1610612761.0,Toronto,Raptors,TOR,0022600219,,,
+1641755,Kevin,McCullar Jr.,11,1610612761.0,Toronto,Raptors,TOR,0022600219,,,
+1630567,Scottie,Barnes,4,1610612761.0,Toronto,Raptors,TOR,0022600219,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600219,,,
+1641725,Trey,Alexander,15,1610612762.0,Utah,Jazz,UTA,0022600224,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600224,,,
+1628374,Lauri,Markkanen,23,1610612762.0,Utah,Jazz,UTA,0022600224,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600224,,,
+1643593,Izaiyah,Nelson,25,1610612753.0,Orlando,Magic,ORL,0022600224,,,
+1642869,Noah,Penda,93,1610612753.0,Orlando,Magic,ORL,0022600224,,,
+1631094,Paolo,Banchero,5,1610612753.0,Orlando,Magic,ORL,0022600224,,,
+1630591,Jalen,Suggs,4,1610612753.0,Orlando,Magic,ORL,0022600224,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0022600224,,,
+1642880,Kam,Jones,19,1610612749.0,Milwaukee,Bucks,MIL,0022600222,,,
+1642504,Cormac,Ryan,30,1610612749.0,Milwaukee,Bucks,MIL,0022600222,,,
+1626167,Myles,Turner,3,1610612749.0,Milwaukee,Bucks,MIL,0022600222,,,
+1643024,Chris,Manon,30,1610612747.0,Los Angeles,Lakers,LAL,0022600222,,,
+1641751,Arthur,Kaluma,47,1610612747.0,Los Angeles,Lakers,LAL,0022600222,,,
+1629656,Quentin,Grimes,5,1610612747.0,Los Angeles,Lakers,LAL,0022600222,,,
+1643621,Tre,Donaldson,24,1610612748.0,Miami,Heat,MIA,0022600214,,,
+1642884,Vladislav,Goldin,50,1610612748.0,Miami,Heat,MIA,0022600214,,,
+1641725,Trey,Alexander,15,1610612762.0,Utah,Jazz,UTA,0022600214,,,
+1641718,Keyonte,George,3,1610612762.0,Utah,Jazz,UTA,0022600214,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600214,,,
+1628374,Lauri,Markkanen,23,1610612762.0,Utah,Jazz,UTA,0022600214,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600214,,,
+1643738,Malik,Dia,8,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1643555,Jaron,Pierre Jr.,10,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1642274,Yves,Missi,21,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1630570,Trendon,Watford,9,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1630530,Trey,Murphy III,25,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1629627,Zion,Williamson,1,1610612740.0,New Orleans,Pelicans,NOP,0022600210,,,
+1642954,Will,Richard,3,1610612744.0,Golden State,Warriors,GSW,0022600210,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022600210,,,
+204001,Kristaps,Porzingis,7,1610612744.0,Golden State,Warriors,GSW,0022600210,,,
+202710,Jimmy,Butler III,10,1610612744.0,Golden State,Warriors,GSW,0022600210,,,
+1643563,Richie,Saunders,5,1610612763.0,Memphis,Grizzlies,MEM,0022600206,,,
+1643510,Karim,Lopez,35,1610612763.0,Memphis,Grizzlies,MEM,0022600206,,,
+1642942,Jahmai,Mashack,21,1610612763.0,Memphis,Grizzlies,MEM,0022600206,,,
+1630590,Scotty,Pippen Jr.,1,1610612763.0,Memphis,Grizzlies,MEM,0022600206,,,
+1630191,Isaiah,Stewart,28,1610612763.0,Memphis,Grizzlies,MEM,0022600206,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600206,,,
+1642867,Collin,Murray-Boyles,30,1610612761.0,Toronto,Raptors,TOR,0022600206,,,
+1630567,Scottie,Barnes,4,1610612761.0,Toronto,Raptors,TOR,0022600206,,,
+1630193,Immanuel,Quickley,5,1610612761.0,Toronto,Raptors,TOR,0022600206,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600206,,,
+1643621,Tre,Donaldson,24,1610612748.0,Miami,Heat,MIA,0022600202,,,
+1642884,Vladislav,Goldin,50,1610612748.0,Miami,Heat,MIA,0022600202,,,
+1642352,Keshad,Johnson,16,1610612748.0,Miami,Heat,MIA,0022600202,,,
+1642951,Sean,Pedulla,3,1610612758.0,Sacramento,Kings,SAC,0022600202,,,
+1642875,Maxime,Raynaud,42,1610612758.0,Sacramento,Kings,SAC,0022600202,,,
+1627734,Domantas,Sabonis,11,1610612758.0,Sacramento,Kings,SAC,0022600202,,,
+1627732,Ben,Simmons,25,1610612758.0,Sacramento,Kings,SAC,0022600202,,,
+1643024,Chris,Manon,30,1610612747.0,Los Angeles,Lakers,LAL,0022600197,,,
+1641751,Arthur,Kaluma,47,1610612747.0,Los Angeles,Lakers,LAL,0022600197,,,
+1629029,Luka,Doncic,77,1610612747.0,Los Angeles,Lakers,LAL,0022600197,,,
+1642391,Ugonna,Onyenso,34,1610612765.0,Detroit,Pistons,DET,0022600197,,,
+1641989,Elijah,Harkless,94,1610612765.0,Detroit,Pistons,DET,0022600197,,,
+1631105,Jalen,Duren,0,1610612765.0,Detroit,Pistons,DET,0022600197,,,
+1630198,Isaiah,Joe,17,1610612765.0,Detroit,Pistons,DET,0022600197,,,
+1643539,Henri,Veesaar,13,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1642933,Keshon,Gilbert,0,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1642854,Asa,Newell,14,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1642484,RayJ,Dennis,10,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1631243,Mouhamed,Gueye,18,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0022600190,,,
+1643548,Tyler,Bilodeau,34,1610612751.0,Brooklyn,Nets,BKN,0022600190,,,
+1643538,Joshua,Jefferson,9,1610612751.0,Brooklyn,Nets,BKN,0022600190,,,
+1642879,Ben,Saraf,77,1610612751.0,Brooklyn,Nets,BKN,0022600190,,,
+1642856,Egor,Demin,8,1610612751.0,Brooklyn,Nets,BKN,0022600190,,,
+1641761,Grant,Nelson,16,1610612751.0,Brooklyn,Nets,BKN,0022600190,,,
+1643593,Izaiyah,Nelson,25,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1642869,Noah,Penda,93,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1631094,Paolo,Banchero,5,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1630591,Jalen,Suggs,4,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1630217,Desmond,Bane,3,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1628371,Jonathan,Isaac,1,1610612753.0,Orlando,Magic,ORL,0022600193,,,
+1643633,Graham,Ike,45,1610612744.0,Golden State,Warriors,GSW,0022600193,,,
+1630541,Moses,Moody,4,1610612744.0,Golden State,Warriors,GSW,0022600193,,,
+204001,Kristaps,Porzingis,7,1610612744.0,Golden State,Warriors,GSW,0022600193,,,
+202710,Jimmy,Butler III,10,1610612744.0,Golden State,Warriors,GSW,0022600193,,,
+1642850,Thomas,Sorber,12,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1642260,Nikola,Topic,44,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1641717,Cason,Wallace,22,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1631119,Jaylin,Williams,6,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1631114,Jalen,Williams,8,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1631096,Chet,Holmgren,7,1610612760.0,Oklahoma City,Thunder,OKC,0022600192,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+203076,Anthony,Davis,23,1610612764.0,Washington,Wizards,WAS,0022600192,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1642400,Tristan,Enaruna,21,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1642281,Jaylon,Tyson,20,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1631215,Khalifa,Diop,18,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1630241,Sam,Merrill,5,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1628386,Jarrett,Allen,31,1610612739.0,Cleveland,Cavaliers,CLE,0022600191,,,
+1643589,Tyler,Nickel,55,1610612752.0,New York,Knicks,NYK,0022600191,,,
+1643022,Jaden,Akins,14,1610612752.0,New York,Knicks,NYK,0022600191,,,
+1628404,Josh,Hart,3,1610612752.0,New York,Knicks,NYK,0022600191,,,
+1642948,Ryan,Nembhard,9,1610612743.0,Denver,Nuggets,DEN,0022600189,,,
+1641715,Cam,Whitmore,0,1610612743.0,Denver,Nuggets,DEN,0022600189,,,
+1642277,Johnny,Furphy,12,1610612754.0,Indiana,Pacers,IND,0022600189,,,
+1641767,Ben,Sheppard,26,1610612754.0,Indiana,Pacers,IND,0022600189,,,
+1641738,Kobe,Brown,24,1610612754.0,Indiana,Pacers,IND,0022600189,,,
+1630169,Tyrese,Haliburton,0,1610612754.0,Indiana,Pacers,IND,0022600189,,,
+1643418,Cameron,Carr,43,1610612747.0,Los Angeles,Lakers,LAL,0022600032,,,
+1643024,Chris,Manon,30,1610612747.0,Los Angeles,Lakers,LAL,0022600032,,,
+1642355,Bronny,James,9,1610612747.0,Los Angeles,Lakers,LAL,0022600032,,,
+1641751,Arthur,Kaluma,47,1610612747.0,Los Angeles,Lakers,LAL,0022600032,,,
+1642910,John,Tonje,2,1610612757.0,Portland,Trail Blazers,POR,0022600032,,,
+1631101,Shaedon,Sharpe,17,1610612757.0,Portland,Trail Blazers,POR,0022600032,,,
+1630249,Vit,Krejci,27,1610612757.0,Portland,Trail Blazers,POR,0022600032,,,
+1629630,Ja,Morant,1,1610612757.0,Portland,Trail Blazers,POR,0022600032,,,
+1641725,Trey,Alexander,15,1610612762.0,Utah,Jazz,UTA,0022600028,,,
+1631127,Harrison,Ingram,0,1610612762.0,Utah,Jazz,UTA,0022600028,,,
+1628991,Jaren,Jackson Jr.,20,1610612762.0,Utah,Jazz,UTA,0022600028,,,
+203994,Jusuf,Nurkic,30,1610612762.0,Utah,Jazz,UTA,0022600028,,,
+1643547,Sergio,de Larrea,55,1610612742.0,Dallas,Mavericks,DAL,0022600028,,,
+1641844,Tarik,Biberovic,13,1610612742.0,Dallas,Mavericks,DAL,0022600028,,,
+1641726,Dereck,Lively II,2,1610612742.0,Dallas,Mavericks,DAL,0022600028,,,
+1642881,Bogoljub,Markovic,23,1610612749.0,Milwaukee,Bucks,MIL,0022600030,,,
+1642880,Kam,Jones,19,1610612749.0,Milwaukee,Bucks,MIL,0022600030,,,
+1642504,Cormac,Ryan,30,1610612749.0,Milwaukee,Bucks,MIL,0022600030,,,
+1631250,Pete,Nance,35,1610612749.0,Milwaukee,Bucks,MIL,0022600030,,,
+1642927,Nate,Bittle,12,1610612761.0,Toronto,Raptors,TOR,0022600030,,,
+1641869,Malachi,Smith,18,1610612761.0,Toronto,Raptors,TOR,0022600030,,,
+1641755,Kevin,McCullar Jr.,9,1610612761.0,Toronto,Raptors,TOR,0022600030,,,
+1630567,Scottie,Barnes,4,1610612761.0,Toronto,Raptors,TOR,0022600030,,,
+202695,Kawhi,Leonard,2,1610612761.0,Toronto,Raptors,TOR,0022600030,,,
+1643738,Malik,Dia,8,1610612740.0,New Orleans,Pelicans,NOP,0022600031,,,
+1643555,Jaron,Pierre Jr.,10,1610612740.0,New Orleans,Pelicans,NOP,0022600031,,,
+1642274,Yves,Missi,21,1610612740.0,New Orleans,Pelicans,NOP,0022600031,,,
+1630545,Terrence,Shannon Jr,4,1610612750.0,Minnesota,Timberwolves,MIN,0022600031,,,
+1630162,Anthony,Edwards,5,1610612750.0,Minnesota,Timberwolves,MIN,0022600031,,,
+1628978,Donte,DiVincenzo,0,1610612750.0,Minnesota,Timberwolves,MIN,0022600031,,,
+1641737,Adem,Bona,30,1610612755.0,Philadelphia,76ers,PHI,0022600027,,,
+1641712,Rayan,Rupert,12,1610612755.0,Philadelphia,76ers,PHI,0022600027,,,
+1631230,Dominick,Barlow,25,1610612755.0,Philadelphia,76ers,PHI,0022600027,,,
+1631126,Caleb,Love,8,1610612755.0,Philadelphia,76ers,PHI,0022600027,,,
+1630574,Ariel,Hukporti,55,1610612755.0,Philadelphia,76ers,PHI,0022600027,,,
+1643640,Ernest,"Udeh, Jr.",88,1610612739.0,Cleveland,Cavaliers,CLE,0022600027,,,
+1642281,Jaylon,Tyson,20,1610612739.0,Cleveland,Cavaliers,CLE,0022600027,,,
+1641772,Nae'Qwan,Tomlin,35,1610612739.0,Cleveland,Cavaliers,CLE,0022600027,,,
+1631215,Khalifa,Diop,18,1610612739.0,Cleveland,Cavaliers,CLE,0022600027,,,
+1628386,Jarrett,Allen,31,1610612739.0,Cleveland,Cavaliers,CLE,0022600027,,,
+1643539,Henri,Veesaar,13,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1642933,Keshon,Gilbert,0,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1642484,RayJ,Dennis,10,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1631243,Mouhamed,Gueye,18,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1630552,Jalen,Johnson,1,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1629111,Jock,Landale,31,1610612737.0,Atlanta,Hawks,ATL,0022600025,,,
+1643590,Felix,Okpara,34,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+1642364,Jamir,Watkins,5,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+1641774,Tristan,Vukcevic,0,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+1641736,Reece,Beekman,26,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+1630551,Justin,Champagnie,9,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+203076,Anthony,Davis,23,1610612764.0,Washington,Wizards,WAS,0022600025,,,
+1155,JB,DeRosa,14  ,,,,,0022500579,0022500579,JB DeRosa,J. DeRosa
+1201,Leon,Wood,40  ,,,,,0022500579,0022500579,Leon Wood,L. Wood
+201638,Brent,Barnaky,36  ,,,,,0022500579,0022500579,Brent Barnaky,B. Barnaky
+1201,Leon,Wood,40  ,,,,,0022501226,0022501226,Leon Wood,L. Wood
+1662,Bill,Kennedy,55  ,,,,,0022501226,0022501226,Bill Kennedy,B. Kennedy
+203054,Che,Flores,91  ,,,,,0022501226,0022501226,Che Flores,C. Flores
+200833,Eric,Dalen,37  ,,,,,0022501222,0022501222,Eric Dalen,E. Dalen
+202007,Nick,Buchert,3   ,,,,,0022501222,0022501222,Nick Buchert,N. Buchert
+1628168,Jenna,Reneau,93  ,,,,,0022501222,0022501222,Jenna Reneau,J. Reneau
+1148,James,Capers,19  ,,,,,0022501224,0022501224,James Capers,J. Capers
+1627963,Phenizee,Ransom,70  ,,,,,0022501224,0022501224,Phenizee Ransom,P. Ransom
+1629183,Pat,O'Connell,90  ,,,,,0022501224,0022501224,Pat O'Connell,P. O'Connell
+2534,Zach,Zarba,15  ,,,,,0022501225,0022501225,Zach Zarba,Z. Zarba
+1627541,Natalie,Sago,9   ,,,,,0022501225,0022501225,Natalie Sago,N. Sago
+1628485,JD,Ralls,80  ,,,,,0022501225,0022501225,JD Ralls,J. Ralls
+201246,Kevin,Cutler,34  ,,,,,0022501227,0022501227,Kevin Cutler,K. Cutler
+202026,Karl,Lane,77  ,,,,,0022501227,0022501227,Karl Lane,K. Lane
+1627964,Jonathan,Sterling,17  ,,,,,0022501227,0022501227,Jonathan Sterling,J. Sterling
+101284,John,Goble,10  ,,,,,0022501223,0022501223,John Goble,J. Goble
+203593,Justin,Van Duyne,64  ,,,,,0022501223,0022501223,Justin Van Duyne,J. Van Duyne
+1628481,Simone,Jelks,81  ,,,,,0022501223,0022501223,Simone Jelks,S. Jelks
+202053,Scott,Twardoski,52  ,,,,,0022501228,0022501228,Scott Twardoski,S. Twardoski
+204059,Tyler,Ford,39  ,,,,,0022501228,0022501228,Tyler Ford,T. Ford
+1628954,Jenna,Schroeder,20  ,,,,,0022501228,0022501228,Jenna Schroeder,J. Schroeder
+202037,J.T.,Orr,72  ,,,,,0022501221,0022501221,J.T. Orr,J. Orr
+203591,Mitchell,Ervin,27  ,,,,,0022501221,0022501221,Mitchell Ervin,M. Ervin
+1628159,Mousa,Dagher,28  ,,,,,0022501221,0022501221,Mousa Dagher,M. Dagher
+200832,Curtis,Blair,74  ,,,,,0022501220,0022501220,Curtis Blair,C. Blair
+200834,Mark,Lindsay,29  ,,,,,0022501220,0022501220,Mark Lindsay,M. Lindsay
+1627526,Matt,Kallio,53  ,,,,,0022501220,0022501220,Matt Kallio,M. Kallio
+204058,Gediminas,Petraitis,50  ,,,,,0022501217,0022501217,Gediminas Petraitis,G. Petraitis
+1627539,Tyler,Ricks,95  ,,,,,0022501217,0022501217,Tyler Ricks,T. Ricks
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022501217,0022501217,Ashley Moyer-Gleich,A. Moyer-Gleich
+1155,JB,DeRosa,14  ,,,,,0022501219,0022501219,JB DeRosa,J. DeRosa
+202901,Matt,Myers,43  ,,,,,0022501219,0022501219,Matt Myers,M. Myers
+203592,Dedric,Taylor,21  ,,,,,0022501219,0022501219,Dedric Taylor,D. Taylor
+1179,Rodney,Mott,71  ,,,,,0022501218,0022501218,Rodney Mott,R. Mott
+1193,Michael,Smith,38  ,,,,,0022501218,0022501218,Michael Smith,M. Smith
+202007,Nick,Buchert,3   ,,,,,0022501218,0022501218,Nick Buchert,N. Buchert
+1146,Tony,Brothers,25  ,,,,,0022501216,0022501216,Tony Brothers,T. Brothers
+200833,Eric,Dalen,37  ,,,,,0022501216,0022501216,Eric Dalen,E. Dalen
+1627519,John,Conley,56  ,,,,,0022501216,0022501216,John Conley,J. Conley
+2004,Courtney,Kirkland,61  ,,,,,0022501209,0022501209,Courtney Kirkland,C. Kirkland
+1627529,Suyash,Mehta,82  ,,,,,0022501209,0022501209,Suyash Mehta,S. Mehta
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022501209,0022501209,Ashley Moyer-Gleich,A. Moyer-Gleich
+101284,John,Goble,10  ,,,,,0022501215,0022501215,John Goble,J. Goble
+202056,CJ,Washington,12  ,,,,,0022501215,0022501215,CJ Washington,C. Washington
+1628951,John,Butler,30  ,,,,,0022501215,0022501215,John Butler,J. Butler
+2003,Pat,Fraher,26  ,,,,,0022501212,0022501212,Pat Fraher,P. Fraher
+201246,Kevin,Cutler,34  ,,,,,0022501212,0022501212,Kevin Cutler,K. Cutler
+1628172,Evan,Scott,78  ,,,,,0022501212,0022501212,Evan Scott,E. Scott
+1201,Leon,Wood,40  ,,,,,0022501214,0022501214,Leon Wood,L. Wood
+202053,Scott,Twardoski,52  ,,,,,0022501214,0022501214,Scott Twardoski,S. Twardoski
+1627962,Jacyn,Goble,68  ,,,,,0022501214,0022501214,Jacyn Goble,J. Goble
+1162,Scott,Foster,48  ,,,,,0022501213,0022501213,Scott Foster,S. Foster
+1627541,Natalie,Sago,9   ,,,,,0022501213,0022501213,Natalie Sago,N. Sago
+1628168,Jenna,Reneau,93  ,,,,,0022501213,0022501213,Jenna Reneau,J. Reneau
+202058,James,Williams,60  ,,,,,0022501211,0022501211,James Williams,J. Williams
+203592,Dedric,Taylor,21  ,,,,,0022501211,0022501211,Dedric Taylor,D. Taylor
+1629177,Biniam,Maru,94  ,,,,,0022501211,0022501211,Biniam Maru,B. Maru
+1155,JB,DeRosa,14  ,,,,,0022501210,0022501210,JB DeRosa,J. DeRosa
+1662,Bill,Kennedy,55  ,,,,,0022501210,0022501210,Bill Kennedy,B. Kennedy
+1629175,Brent,Haskill,92  ,,,,,0022501210,0022501210,Brent Haskill,B. Haskill
+202027,Tre,Maddox,23  ,,,,,0022501206,0022501206,Tre Maddox,T. Maddox
+203591,Mitchell,Ervin,27  ,,,,,0022501206,0022501206,Mitchell Ervin,M. Ervin
+1629183,Pat,O'Connell,90  ,,,,,0022501206,0022501206,Pat O'Connell,P. O'Connell
+200834,Mark,Lindsay,29  ,,,,,0022501205,0022501205,Mark Lindsay,M. Lindsay
+202026,Karl,Lane,77  ,,,,,0022501205,0022501205,Karl Lane,K. Lane
+202037,J.T.,Orr,72  ,,,,,0022501205,0022501205,J.T. Orr,J. Orr
+2002,Derrick,Collins,11  ,,,,,0022501208,0022501208,Derrick Collins,D. Collins
+203593,Justin,Van Duyne,64  ,,,,,0022501208,0022501208,Justin Van Duyne,J. Van Duyne
+1628159,Mousa,Dagher,28  ,,,,,0022501208,0022501208,Mousa Dagher,M. Dagher
+204058,Gediminas,Petraitis,50  ,,,,,0022501207,0022501207,Gediminas Petraitis,G. Petraitis
+1627964,Jonathan,Sterling,17  ,,,,,0022501207,0022501207,Jonathan Sterling,J. Sterling
+1628484,Dannica,Baroody,89  ,,,,,0022501207,0022501207,Dannica Baroody,D. Baroody
+1662,Bill,Kennedy,55  ,,,,,0022600215,0022600215,Bill Kennedy,B. Kennedy
+201246,Kevin,Cutler,34  ,,,,,0022600215,0022600215,Kevin Cutler,K. Cutler
+202901,Matt,Myers,43  ,,,,,0022600215,0022600215,Matt Myers,M. Myers
+1148,James,Capers,19  ,,,,,0022600212,0022600212,James Capers,J. Capers
+2530,Ed,Malloy,7   ,,,,,0022600212,0022600212,Ed Malloy,E. Malloy
+1630886,Intae,Hwang,73  ,,,,,0022600212,0022600212,Intae Hwang,I. Hwang
+200832,Curtis,Blair,74  ,,,,,0022600216,0022600216,Curtis Blair,C. Blair
+200833,Eric,Dalen,37  ,,,,,0022600216,0022600216,Eric Dalen,E. Dalen
+1628171,Brandon,Schwab,86  ,,,,,0022600216,0022600216,Brandon Schwab,B. Schwab
+2715,Eric,Lewis,42  ,,,,,0022600213,0022600213,Eric Lewis,E. Lewis
+203591,Mitchell,Ervin,27  ,,,,,0022600213,0022600213,Mitchell Ervin,M. Ervin
+1629175,Brent,Haskill,92  ,,,,,0022600213,0022600213,Brent Haskill,B. Haskill
+1193,Michael,Smith,38  ,,,,,0022600211,0022600211,Michael Smith,M. Smith
+200834,Mark,Lindsay,29  ,,,,,0022600211,0022600211,Mark Lindsay,M. Lindsay
+201638,Brent,Barnaky,36  ,,,,,0022600211,0022600211,Brent Barnaky,B. Barnaky
+101283,Brian,Forte,45  ,,,,,0022600203,0022600203,Brian Forte,B. Forte
+202058,James,Williams,60  ,,,,,0022600203,0022600203,James Williams,J. Williams
+203054,Che,Flores,91  ,,,,,0022600203,0022600203,Che Flores,C. Flores
+1146,Tony,Brothers,25  ,,,,,0022600205,0022600205,Tony Brothers,T. Brothers
+1627962,Jacyn,Goble,68  ,,,,,0022600205,0022600205,Jacyn Goble,J. Goble
+1629183,Pat,O'Connell,90  ,,,,,0022600205,0022600205,Pat O'Connell,P. O'Connell
+202007,Nick,Buchert,3   ,,,,,0022600208,0022600208,Nick Buchert,N. Buchert
+1628480,Robert,Hussey,85  ,,,,,0022600208,0022600208,Robert Hussey,R. Hussey
+1628951,John,Butler,30  ,,,,,0022600208,0022600208,John Butler,J. Butler
+203593,Justin,Van Duyne,64  ,,,,,0022600209,0022600209,Justin Van Duyne,J. Van Duyne
+1627541,Natalie,Sago,9   ,,,,,0022600209,0022600209,Natalie Sago,N. Sago
+1627961,Brandon,Adair,67  ,,,,,0022600209,0022600209,Brandon Adair,B. Adair
+1626300,Ray,Acosta,54  ,,,,,0022600204,0022600204,Ray Acosta,R. Acosta
+1626302,Aaron,Smith,51  ,,,,,0022600204,0022600204,Aaron Smith,A. Smith
+1627529,Suyash,Mehta,47  ,,,,,0022600204,0022600204,Suyash Mehta,S. Mehta
+1155,JB,DeRosa,14  ,,,,,0022600207,0022600207,JB DeRosa,J. DeRosa
+2882,Sean,Wright,4   ,,,,,0022600207,0022600207,Sean Wright,S. Wright
+1628485,JD,Ralls,80  ,,,,,0022600207,0022600207,JD Ralls,J. Ralls
+1830,Marc,Davis,8   ,,,,,0022600199,0022600199,Marc Davis,M. Davis
+203592,Dedric,Taylor,21  ,,,,,0022600199,0022600199,Dedric Taylor,D. Taylor
+1642139,Kastine,Evans,78  ,,,,,0022600199,0022600199,Kastine Evans,K. Evans
+202041,Kevin,Scott,24  ,,,,,0022600200,0022600200,Kevin Scott,K. Scott
+1627964,Jonathan,Sterling,17  ,,,,,0022600200,0022600200,Jonathan Sterling,J. Sterling
+1629183,Pat,O'Connell,90  ,,,,,0022600200,0022600200,Pat O'Connell,P. O'Connell
+1151,Sean,Corbin,33  ,,,,,0022600201,0022600201,Sean Corbin,S. Corbin
+201246,Kevin,Cutler,74  ,,,,,0022600201,0022600201,Kevin Cutler,K. Cutler
+1630879,Nate,Cearley,84  ,,,,,0022600201,0022600201,Nate Cearley,N. Cearley
+203591,Mitchell,Ervin,27  ,,,,,0022600198,0022600198,Mitchell Ervin,M. Ervin
+1627519,John,Conley,56  ,,,,,0022600198,0022600198,John Conley,J. Conley
+1628159,Mousa,Dagher,28  ,,,,,0022600198,0022600198,Mousa Dagher,M. Dagher
+1662,Bill,Kennedy,55  ,,,,,0022600195,0022600195,Bill Kennedy,B. Kennedy
+202027,Tre,Maddox,23  ,,,,,0022600195,0022600195,Tre Maddox,T. Maddox
+1628484,Dannica,Baroody,89  ,,,,,0022600195,0022600195,Dannica Baroody,D. Baroody
+202049,Ben,Taylor,46  ,,,,,0022600194,0022600194,Ben Taylor,B. Taylor
+1626301,Jason,Goldenberg,35  ,,,,,0022600194,0022600194,Jason Goldenberg,J. Goldenberg
+1628168,Jenna,Reneau,93  ,,,,,0022600194,0022600194,Jenna Reneau,J. Reneau
+201638,Brent,Barnaky,36  ,,,,,0022600029,0022600029,Brent Barnaky,B. Barnaky
+202035,Brett,Nansel,44  ,,,,,0022600029,0022600029,Brett Nansel,B. Nansel
+203593,Justin,Van Duyne,64  ,,,,,0022600029,0022600029,Justin Van Duyne,J. Van Duyne
+1627524,Nate,Green,41  ,,,,,0022600033,0022600033,Nate Green,N. Green
+1627962,Jacyn,Goble,68  ,,,,,0022600033,0022600033,Jacyn Goble,J. Goble
+1628480,Robert,Hussey,85  ,,,,,0022600033,0022600033,Robert Hussey,R. Hussey
+1146,Tony,Brothers,25  ,,,,,0022600026,0022600026,Tony Brothers,T. Brothers
+201245,Marat,Kogut,32  ,,,,,0022600026,0022600026,Marat Kogut,M. Kogut
+1629175,Brent,Haskill,92  ,,,,,0022600026,0022600026,Brent Haskill,B. Haskill
+1662,Bill,Kennedy,55  ,,,,,0022600188,0022600188,Bill Kennedy,B. Kennedy
+1626301,Jason,Goldenberg,35  ,,,,,0022600188,0022600188,Jason Goldenberg,J. Goldenberg
+1630888,Chelisa,Painter,79  ,,,,,0022600188,0022600188,Chelisa Painter,C. Painter
+200834,Mark,Lindsay,29  ,,,,,0022600187,0022600187,Mark Lindsay,M. Lindsay
+202026,Karl,Lane,77  ,,,,,0022600187,0022600187,Karl Lane,K. Lane
+1628484,Dannica,Baroody,89  ,,,,,0022600187,0022600187,Dannica Baroody,D. Baroody
+204058,Gediminas,Petraitis,50  ,,,,,0022600174,0022600174,Gediminas Petraitis,G. Petraitis
+1627534,Andy,Nagy,83  ,,,,,0022600174,0022600174,Andy Nagy,A. Nagy
+1627961,Brandon,Adair,67  ,,,,,0022600174,0022600174,Brandon Adair,B. Adair
+202007,Nick,Buchert,3   ,,,,,0022600183,0022600183,Nick Buchert,N. Buchert
+1627962,Jacyn,Goble,68  ,,,,,0022600183,0022600183,Jacyn Goble,J. Goble
+1628480,Robert,Hussey,85  ,,,,,0022600183,0022600183,Robert Hussey,R. Hussey
+1148,James,Capers,19  ,,,,,0022600175,0022600175,James Capers,J. Capers
+203592,Dedric,Taylor,21  ,,,,,0022600175,0022600175,Dedric Taylor,D. Taylor
+1629769,Julian,Scott,76  ,,,,,0022600175,0022600175,Julian Scott,J. Scott
+101284,John,Goble,10  ,,,,,0022600180,0022600180,John Goble,J. Goble
+1627964,Jonathan,Sterling,17  ,,,,,0022600180,0022600180,Jonathan Sterling,J. Sterling
+1628951,John,Butler,30  ,,,,,0022600180,0022600180,John Butler,J. Butler
+2530,Ed,Malloy,7   ,,,,,0022600185,0022600185,Ed Malloy,E. Malloy
+1626301,Jason,Goldenberg,35  ,,,,,0022600185,0022600185,Jason Goldenberg,J. Goldenberg
+1630888,Chelisa,Painter,79  ,,,,,0022600185,0022600185,Chelisa Painter,C. Painter
+1830,Marc,Davis,8   ,,,,,0022600173,0022600173,Marc Davis,M. Davis
+1627524,Nate,Green,41  ,,,,,0022600173,0022600173,Nate Green,N. Green
+1627541,Natalie,Sago,9   ,,,,,0022600173,0022600173,Natalie Sago,N. Sago
+1155,JB,DeRosa,14  ,,,,,0022600179,0022600179,JB DeRosa,J. DeRosa
+2004,Courtney,Kirkland,61  ,,,,,0022600179,0022600179,Courtney Kirkland,C. Kirkland
+1630886,Intae,Hwang,73  ,,,,,0022600179,0022600179,Intae Hwang,I. Hwang
+201246,Kevin,Cutler,34  ,,,,,0022600182,0022600182,Kevin Cutler,K. Cutler
+202026,Karl,Lane,77  ,,,,,0022600182,0022600182,Karl Lane,K. Lane
+1628484,Dannica,Baroody,89  ,,,,,0022600182,0022600182,Dannica Baroody,D. Baroody
+202049,Ben,Taylor,46  ,,,,,0022600178,0022600178,Ben Taylor,B. Taylor
+1628159,Mousa,Dagher,28  ,,,,,0022600178,0022600178,Mousa Dagher,M. Dagher
+1629171,Agon,Abazi,88  ,,,,,0022600178,0022600178,Agon Abazi,A. Abazi
+203593,Justin,Van Duyne,64  ,,,,,0022600181,0022600181,Justin Van Duyne,J. Van Duyne
+204059,Tyler,Ford,39  ,,,,,0022600181,0022600181,Tyler Ford,T. Ford
+1641518,Gina,Catanzariti,75  ,,,,,0022600181,0022600181,Gina Catanzariti,G. Catanzariti
+2882,Sean,Wright,4   ,,,,,0022600186,0022600186,Sean Wright,S. Wright
+1627526,Matt,Kallio,53  ,,,,,0022600186,0022600186,Matt Kallio,M. Kallio
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600186,0022600186,Sha'Rae Mitchell,S. Mitchell
+200832,Curtis,Blair,74  ,,,,,0022600184,0022600184,Curtis Blair,C. Blair
+201638,Brent,Barnaky,36  ,,,,,0022600184,0022600184,Brent Barnaky,B. Barnaky
+1628481,Simone,Jelks,81  ,,,,,0022600184,0022600184,Simone Jelks,S. Jelks
+101283,Brian,Forte,45  ,,,,,0022600177,0022600177,Brian Forte,B. Forte
+1626300,Ray,Acosta,54  ,,,,,0022600177,0022600177,Ray Acosta,R. Acosta
+1629175,Brent,Haskill,92  ,,,,,0022600177,0022600177,Brent Haskill,B. Haskill
+2534,Zach,Zarba,15  ,,,,,0022600176,0022600176,Zach Zarba,Z. Zarba
+2715,Eric,Lewis,42  ,,,,,0022600176,0022600176,Eric Lewis,E. Lewis
+1630887,Klajdi,Mulla,97  ,,,,,0022600176,0022600176,Klajdi Mulla,K. Mulla
+202007,Nick,Buchert,3   ,,,,,0022600172,0022600172,Nick Buchert,N. Buchert
+1627962,Jacyn,Goble,68  ,,,,,0022600172,0022600172,Jacyn Goble,J. Goble
+1628168,Jenna,Reneau,93  ,,,,,0022600172,0022600172,Jenna Reneau,J. Reneau
+2004,Courtney,Kirkland,61  ,,,,,0022600167,0022600167,Courtney Kirkland,C. Kirkland
+200833,Eric,Dalen,37  ,,,,,0022600167,0022600167,Eric Dalen,E. Dalen
+1627526,Matt,Kallio,53  ,,,,,0022600167,0022600167,Matt Kallio,M. Kallio
+101284,John,Goble,10  ,,,,,0022600169,0022600169,John Goble,J. Goble
+201638,Brent,Barnaky,36  ,,,,,0022600169,0022600169,Brent Barnaky,B. Barnaky
+1630886,Intae,Hwang,73  ,,,,,0022600169,0022600169,Intae Hwang,I. Hwang
+202058,James,Williams,60  ,,,,,0022600162,0022600162,James Williams,J. Williams
+1627529,Suyash,Mehta,47  ,,,,,0022600162,0022600162,Suyash Mehta,S. Mehta
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022600162,0022600162,Ashley Moyer-Gleich,A. Moyer-Gleich
+1201,Leon,Wood,40  ,,,,,0022600163,0022600163,Leon Wood,L. Wood
+2715,Eric,Lewis,42  ,,,,,0022600163,0022600163,Eric Lewis,E. Lewis
+203591,Mitchell,Ervin,27  ,,,,,0022600163,0022600163,Mitchell Ervin,M. Ervin
+202035,Brett,Nansel,44  ,,,,,0022600166,0022600166,Brett Nansel,B. Nansel
+202041,Kevin,Scott,24  ,,,,,0022600166,0022600166,Kevin Scott,K. Scott
+1628951,John,Butler,30  ,,,,,0022600166,0022600166,John Butler,J. Butler
+1151,Sean,Corbin,33  ,,,,,0022600158,0022600158,Sean Corbin,S. Corbin
+1830,Marc,Davis,8   ,,,,,0022600158,0022600158,Marc Davis,M. Davis
+203592,Dedric,Taylor,21  ,,,,,0022600158,0022600158,Dedric Taylor,D. Taylor
+1148,James,Capers,19  ,,,,,0022600161,0022600161,James Capers,J. Capers
+1179,Rodney,Mott,71  ,,,,,0022600161,0022600161,Rodney Mott,R. Mott
+202056,CJ,Washington,12  ,,,,,0022600161,0022600161,CJ Washington,C. Washington
+1162,Scott,Foster,48  ,,,,,0022600164,0022600164,Scott Foster,S. Foster
+1626300,Ray,Acosta,54  ,,,,,0022600164,0022600164,Ray Acosta,R. Acosta
+1628172,Evan,Scott,22  ,,,,,0022600164,0022600164,Evan Scott,E. Scott
+2882,Sean,Wright,4   ,,,,,0022600170,0022600170,Sean Wright,S. Wright
+201246,Kevin,Cutler,34  ,,,,,0022600170,0022600170,Kevin Cutler,K. Cutler
+202037,J.T.,Orr,72  ,,,,,0022600170,0022600170,J.T. Orr,J. Orr
+1146,Tony,Brothers,25  ,,,,,0022600165,0022600165,Tony Brothers,T. Brothers
+2530,Ed,Malloy,7   ,,,,,0022600165,0022600165,Ed Malloy,E. Malloy
+1641515,Italo,Araujo,86  ,,,,,0022600165,0022600165,Italo Araujo,I. Araujo
+200834,Mark,Lindsay,29  ,,,,,0022600168,0022600168,Mark Lindsay,M. Lindsay
+1626302,Aaron,Smith,51  ,,,,,0022600168,0022600168,Aaron Smith,A. Smith
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600168,0022600168,Sha'Rae Mitchell,S. Mitchell
+204058,Gediminas,Petraitis,50  ,,,,,0022600159,0022600159,Gediminas Petraitis,G. Petraitis
+1627964,Jonathan,Sterling,17  ,,,,,0022600159,0022600159,Jonathan Sterling,J. Sterling
+1628485,JD,Ralls,80  ,,,,,0022600159,0022600159,JD Ralls,J. Ralls
+2534,Zach,Zarba,15  ,,,,,0022600160,0022600160,Zach Zarba,Z. Zarba
+201245,Marat,Kogut,32  ,,,,,0022600160,0022600160,Marat Kogut,M. Kogut
+1628954,Jenna,Schroeder,20  ,,,,,0022600160,0022600160,Jenna Schroeder,J. Schroeder
+201639,Josh,Tiven,58  ,,,,,0022600171,0022600171,Josh Tiven,J. Tiven
+1626301,Jason,Goldenberg,35  ,,,,,0022600171,0022600171,Jason Goldenberg,J. Goldenberg
+1630888,Chelisa,Painter,79  ,,,,,0022600171,0022600171,Chelisa Painter,C. Painter
+200832,Curtis,Blair,74  ,,,,,0022600154,0022600154,Curtis Blair,C. Blair
+203054,Che,Flores,91  ,,,,,0022600154,0022600154,Che Flores,C. Flores
+204058,Gediminas,Petraitis,50  ,,,,,0022600154,0022600154,Gediminas Petraitis,G. Petraitis
+1662,Bill,Kennedy,55  ,,,,,0022600155,0022600155,Bill Kennedy,B. Kennedy
+202901,Matt,Myers,43  ,,,,,0022600155,0022600155,Matt Myers,M. Myers
+1628480,Robert,Hussey,85  ,,,,,0022600155,0022600155,Robert Hussey,R. Hussey
+101283,Brian,Forte,45  ,,,,,0022600157,0022600157,Brian Forte,B. Forte
+204059,Tyler,Ford,39  ,,,,,0022600157,0022600157,Tyler Ford,T. Ford
+1630880,Catherine,Chang,83  ,,,,,0022600157,0022600157,Catherine Chang,C. Chang
+2002,Derrick,Collins,11  ,,,,,0022600156,0022600156,Derrick Collins,D. Collins
+202007,Nick,Buchert,3   ,,,,,0022600156,0022600156,Nick Buchert,N. Buchert
+203593,Justin,Van Duyne,64  ,,,,,0022600156,0022600156,Justin Van Duyne,J. Van Duyne
+202027,Tre,Maddox,23  ,,,,,0022600147,0022600147,Tre Maddox,T. Maddox
+1626301,Jason,Goldenberg,35  ,,,,,0022600147,0022600147,Jason Goldenberg,J. Goldenberg
+1629175,Brent,Haskill,92  ,,,,,0022600147,0022600147,Brent Haskill,B. Haskill
+202049,Ben,Taylor,46  ,,,,,0022600148,0022600148,Ben Taylor,B. Taylor
+1627534,Andy,Nagy,18  ,,,,,0022600148,0022600148,Andy Nagy,A. Nagy
+1641515,Italo,Araujo,86  ,,,,,0022600148,0022600148,Italo Araujo,I. Araujo
+201245,Marat,Kogut,32  ,,,,,0022600151,0022600151,Marat Kogut,M. Kogut
+202026,Karl,Lane,77  ,,,,,0022600151,0022600151,Karl Lane,K. Lane
+1628172,Evan,Scott,22  ,,,,,0022600151,0022600151,Evan Scott,E. Scott
+2004,Courtney,Kirkland,61  ,,,,,0022600152,0022600152,Courtney Kirkland,C. Kirkland
+1626300,Ray,Acosta,54  ,,,,,0022600152,0022600152,Ray Acosta,R. Acosta
+1627526,Matt,Kallio,53  ,,,,,0022600152,0022600152,Matt Kallio,M. Kallio
+101284,John,Goble,10  ,,,,,0022600150,0022600150,John Goble,J. Goble
+200833,Eric,Dalen,37  ,,,,,0022600150,0022600150,Eric Dalen,E. Dalen
+202056,CJ,Washington,12  ,,,,,0022600150,0022600150,CJ Washington,C. Washington
+200834,Mark,Lindsay,29  ,,,,,0022600153,0022600153,Mark Lindsay,M. Lindsay
+1626302,Aaron,Smith,51  ,,,,,0022600153,0022600153,Aaron Smith,A. Smith
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600153,0022600153,Sha'Rae Mitchell,S. Mitchell
+1162,Scott,Foster,48  ,,,,,0022600149,0022600149,Scott Foster,S. Foster
+1627541,Natalie,Sago,9   ,,,,,0022600149,0022600149,Natalie Sago,N. Sago
+1628484,Dannica,Baroody,89  ,,,,,0022600149,0022600149,Dannica Baroody,D. Baroody
+2534,Zach,Zarba,15  ,,,,,0022600021,0022600021,Zach Zarba,Z. Zarba
+1628480,Robert,Hussey,85  ,,,,,0022600021,0022600021,Robert Hussey,R. Hussey
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022600021,0022600021,Ashley Moyer-Gleich,A. Moyer-Gleich
+1662,Bill,Kennedy,55  ,,,,,0022600018,0022600018,Bill Kennedy,B. Kennedy
+202041,Kevin,Scott,24  ,,,,,0022600018,0022600018,Kevin Scott,K. Scott
+1628481,Simone,Jelks,81  ,,,,,0022600018,0022600018,Simone Jelks,S. Jelks
+1148,James,Capers,19  ,,,,,0022600015,0022600015,James Capers,J. Capers
+1151,Sean,Corbin,33  ,,,,,0022600015,0022600015,Sean Corbin,S. Corbin
+1628171,Brandon,Schwab,86  ,,,,,0022600015,0022600015,Brandon Schwab,B. Schwab
+2003,Pat,Fraher,26  ,,,,,0022600016,0022600016,Pat Fraher,P. Fraher
+202053,Scott,Twardoski,52  ,,,,,0022600016,0022600016,Scott Twardoski,S. Twardoski
+1627524,Nate,Green,41  ,,,,,0022600016,0022600016,Nate Green,N. Green
+101283,Brian,Forte,45  ,,,,,0022600024,0022600024,Brian Forte,B. Forte
+204059,Tyler,Ford,39  ,,,,,0022600024,0022600024,Tyler Ford,T. Ford
+1628159,Mousa,Dagher,28  ,,,,,0022600024,0022600024,Mousa Dagher,M. Dagher
+1830,Marc,Davis,8   ,,,,,0022600017,0022600017,Marc Davis,M. Davis
+2530,Ed,Malloy,7   ,,,,,0022600017,0022600017,Ed Malloy,E. Malloy
+1629177,Biniam,Maru,94  ,,,,,0022600017,0022600017,Biniam Maru,B. Maru
+2882,Sean,Wright,4   ,,,,,0022600019,0022600019,Sean Wright,S. Wright
+203591,Mitchell,Ervin,27  ,,,,,0022600019,0022600019,Mitchell Ervin,M. Ervin
+1627539,Tyler,Ricks,95  ,,,,,0022600019,0022600019,Tyler Ricks,T. Ricks
+1155,JB,DeRosa,14  ,,,,,0022600022,0022600022,JB DeRosa,J. DeRosa
+201245,Marat,Kogut,32  ,,,,,0022600022,0022600022,Marat Kogut,M. Kogut
+203054,Che,Flores,91  ,,,,,0022600022,0022600022,Che Flores,C. Flores
+1146,Tony,Brothers,25  ,,,,,0022600023,0022600023,Tony Brothers,T. Brothers
+1628951,John,Butler,30  ,,,,,0022600023,0022600023,John Butler,J. Butler
+1628954,Jenna,Schroeder,20  ,,,,,0022600023,0022600023,Jenna Schroeder,J. Schroeder
+2715,Eric,Lewis,42  ,,,,,0022600020,0022600020,Eric Lewis,E. Lewis
+201638,Brent,Barnaky,36  ,,,,,0022600020,0022600020,Brent Barnaky,B. Barnaky
+202035,Brett,Nansel,44  ,,,,,0022600020,0022600020,Brett Nansel,B. Nansel
+201639,Josh,Tiven,58  ,,,,,0022600145,0022600145,Josh Tiven,J. Tiven
+204058,Gediminas,Petraitis,50  ,,,,,0022600145,0022600145,Gediminas Petraitis,G. Petraitis
+1630888,Chelisa,Painter,79  ,,,,,0022600145,0022600145,Chelisa Painter,C. Painter
+201246,Kevin,Cutler,34  ,,,,,0022600146,0022600146,Kevin Cutler,K. Cutler
+204059,Tyler,Ford,39  ,,,,,0022600146,0022600146,Tyler Ford,T. Ford
+1630880,Catherine,Chang,83  ,,,,,0022600146,0022600146,Catherine Chang,C. Chang
+203593,Justin,Van Duyne,64  ,,,,,0022600144,0022600144,Justin Van Duyne,J. Van Duyne
+1627526,Matt,Kallio,53  ,,,,,0022600144,0022600144,Matt Kallio,M. Kallio
+1627962,Jacyn,Goble,68  ,,,,,0022600144,0022600144,Jacyn Goble,J. Goble
+1830,Marc,Davis,8   ,,,,,0022600137,0022600137,Marc Davis,M. Davis
+200834,Mark,Lindsay,29  ,,,,,0022600137,0022600137,Mark Lindsay,M. Lindsay
+1628159,Mousa,Dagher,28  ,,,,,0022600137,0022600137,Mousa Dagher,M. Dagher
+1155,JB,DeRosa,14  ,,,,,0022600132,0022600132,JB DeRosa,J. DeRosa
+202049,Ben,Taylor,46  ,,,,,0022600132,0022600132,Ben Taylor,B. Taylor
+1628171,Brandon,Schwab,49  ,,,,,0022600132,0022600132,Brandon Schwab,B. Schwab
+201245,Marat,Kogut,32  ,,,,,0022600142,0022600142,Marat Kogut,M. Kogut
+202058,James,Williams,60  ,,,,,0022600142,0022600142,James Williams,J. Williams
+1627961,Brandon,Adair,67  ,,,,,0022600142,0022600142,Brandon Adair,B. Adair
+1662,Bill,Kennedy,55  ,,,,,0022600134,0022600134,Bill Kennedy,B. Kennedy
+2882,Sean,Wright,4   ,,,,,0022600134,0022600134,Sean Wright,S. Wright
+1627539,Tyler,Ricks,95  ,,,,,0022600134,0022600134,Tyler Ricks,T. Ricks
+203591,Mitchell,Ervin,27  ,,,,,0022600133,0022600133,Mitchell Ervin,M. Ervin
+1626301,Jason,Goldenberg,35  ,,,,,0022600133,0022600133,Jason Goldenberg,J. Goldenberg
+1628481,Simone,Jelks,81  ,,,,,0022600133,0022600133,Simone Jelks,S. Jelks
+1151,Sean,Corbin,33  ,,,,,0022600138,0022600138,Sean Corbin,S. Corbin
+101283,Brian,Forte,45  ,,,,,0022600138,0022600138,Brian Forte,B. Forte
+1642139,Kastine,Evans,78  ,,,,,0022600138,0022600138,Kastine Evans,K. Evans
+203593,Justin,Van Duyne,64  ,,,,,0022600140,0022600140,Justin Van Duyne,J. Van Duyne
+1627962,Jacyn,Goble,68  ,,,,,0022600140,0022600140,Jacyn Goble,J. Goble
+1628954,Jenna,Schroeder,20  ,,,,,0022600140,0022600140,Jenna Schroeder,J. Schroeder
+200832,Curtis,Blair,74  ,,,,,0022600139,0022600139,Curtis Blair,C. Blair
+1627534,Andy,Nagy,18  ,,,,,0022600139,0022600139,Andy Nagy,A. Nagy
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022600139,0022600139,Ashley Moyer-Gleich,A. Moyer-Gleich
+202026,Karl,Lane,77  ,,,,,0022600143,0022600143,Karl Lane,K. Lane
+202027,Tre,Maddox,23  ,,,,,0022600143,0022600143,Tre Maddox,T. Maddox
+1629175,Brent,Haskill,92  ,,,,,0022600143,0022600143,Brent Haskill,B. Haskill
+1146,Tony,Brothers,25  ,,,,,0022600141,0022600141,Tony Brothers,T. Brothers
+1627519,John,Conley,56  ,,,,,0022600141,0022600141,John Conley,J. Conley
+1628951,John,Butler,30  ,,,,,0022600141,0022600141,John Butler,J. Butler
+2530,Ed,Malloy,7   ,,,,,0022600136,0022600136,Ed Malloy,E. Malloy
+200833,Eric,Dalen,37  ,,,,,0022600136,0022600136,Eric Dalen,E. Dalen
+202053,Scott,Twardoski,52  ,,,,,0022600136,0022600136,Scott Twardoski,S. Twardoski
+2004,Courtney,Kirkland,61  ,,,,,0022600135,0022600135,Courtney Kirkland,C. Kirkland
+1626302,Aaron,Smith,51  ,,,,,0022600135,0022600135,Aaron Smith,A. Smith
+1627963,Phenizee,Ransom,70  ,,,,,0022600135,0022600135,Phenizee Ransom,P. Ransom
+1148,James,Capers,19  ,,,,,0022600130,0022600130,James Capers,J. Capers
+1627529,Suyash,Mehta,82  ,,,,,0022600130,0022600130,Suyash Mehta,S. Mehta
+1627541,Natalie,Sago,9   ,,,,,0022600130,0022600130,Natalie Sago,N. Sago
+202007,Nick,Buchert,3   ,,,,,0022600129,0022600129,Nick Buchert,N. Buchert
+202035,Brett,Nansel,44  ,,,,,0022600129,0022600129,Brett Nansel,B. Nansel
+203592,Dedric,Taylor,21  ,,,,,0022600129,0022600129,Dedric Taylor,D. Taylor
+1162,Scott,Foster,48  ,,,,,0022600131,0022600131,Scott Foster,S. Foster
+203054,Che,Flores,91  ,,,,,0022600131,0022600131,Che Flores,C. Flores
+1630879,Nate,Cearley,84  ,,,,,0022600131,0022600131,Nate Cearley,N. Cearley
+101284,John,Goble,10  ,,,,,0022600128,0022600128,John Goble,J. Goble
+1627964,Jonathan,Sterling,17  ,,,,,0022600128,0022600128,Jonathan Sterling,J. Sterling
+1628485,JD,Ralls,80  ,,,,,0022600128,0022600128,JD Ralls,J. Ralls
+1146,Tony,Brothers,25  ,,,,,0022600124,0022600124,Tony Brothers,T. Brothers
+2715,Eric,Lewis,42  ,,,,,0022600124,0022600124,Eric Lewis,E. Lewis
+1627519,John,Conley,56  ,,,,,0022600124,0022600124,John Conley,J. Conley
+201639,Josh,Tiven,58  ,,,,,0022600122,0022600122,Josh Tiven,J. Tiven
+202041,Kevin,Scott,24  ,,,,,0022600122,0022600122,Kevin Scott,K. Scott
+1630888,Chelisa,Painter,79  ,,,,,0022600122,0022600122,Chelisa Painter,C. Painter
+2534,Zach,Zarba,15  ,,,,,0022600121,0022600121,Zach Zarba,Z. Zarba
+1627962,Jacyn,Goble,68  ,,,,,0022600121,0022600121,Jacyn Goble,J. Goble
+1630887,Klajdi,Mulla,97  ,,,,,0022600121,0022600121,Klajdi Mulla,K. Mulla
+201638,Brent,Barnaky,36  ,,,,,0022600125,0022600125,Brent Barnaky,B. Barnaky
+1626300,Ray,Acosta,54  ,,,,,0022600125,0022600125,Ray Acosta,R. Acosta
+1628159,Mousa,Dagher,28  ,,,,,0022600125,0022600125,Mousa Dagher,M. Dagher
+1662,Bill,Kennedy,55  ,,,,,0022600120,0022600120,Bill Kennedy,B. Kennedy
+2882,Sean,Wright,4   ,,,,,0022600120,0022600120,Sean Wright,S. Wright
+1627539,Tyler,Ricks,95  ,,,,,0022600120,0022600120,Tyler Ricks,T. Ricks
+201245,Marat,Kogut,32  ,,,,,0022600127,0022600127,Marat Kogut,M. Kogut
+202027,Tre,Maddox,23  ,,,,,0022600127,0022600127,Tre Maddox,T. Maddox
+202037,J.T.,Orr,72  ,,,,,0022600127,0022600127,J.T. Orr,J. Orr
+1830,Marc,Davis,8   ,,,,,0022600123,0022600123,Marc Davis,M. Davis
+204058,Gediminas,Petraitis,50  ,,,,,0022600123,0022600123,Gediminas Petraitis,G. Petraitis
+1629769,Julian,Scott,76  ,,,,,0022600123,0022600123,Julian Scott,J. Scott
+2530,Ed,Malloy,7   ,,,,,0022600119,0022600119,Ed Malloy,E. Malloy
+200833,Eric,Dalen,37  ,,,,,0022600119,0022600119,Eric Dalen,E. Dalen
+1629177,Biniam,Maru,45  ,,,,,0022600119,0022600119,Biniam Maru,B. Maru
+1162,Scott,Foster,48  ,,,,,0022600126,0022600126,Scott Foster,S. Foster
+202026,Karl,Lane,77  ,,,,,0022600126,0022600126,Karl Lane,K. Lane
+1630879,Nate,Cearley,84  ,,,,,0022600126,0022600126,Nate Cearley,N. Cearley
+101284,John,Goble,10  ,,,,,0022600114,0022600114,John Goble,J. Goble
+1627534,Andy,Nagy,18  ,,,,,0022600114,0022600114,Andy Nagy,A. Nagy
+1628485,JD,Ralls,80  ,,,,,0022600114,0022600114,JD Ralls,J. Ralls
+2534,Zach,Zarba,15  ,,,,,0022600117,0022600117,Zach Zarba,Z. Zarba
+201246,Kevin,Cutler,34  ,,,,,0022600117,0022600117,Kevin Cutler,K. Cutler
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600117,0022600117,Sha'Rae Mitchell,S. Mitchell
+203591,Mitchell,Ervin,27  ,,,,,0022600118,0022600118,Mitchell Ervin,M. Ervin
+1628172,Evan,Scott,22  ,,,,,0022600118,0022600118,Evan Scott,E. Scott
+1628951,John,Butler,30  ,,,,,0022600118,0022600118,John Butler,J. Butler
+1155,JB,DeRosa,14  ,,,,,0022600112,0022600112,JB DeRosa,J. DeRosa
+200834,Mark,Lindsay,29  ,,,,,0022600112,0022600112,Mark Lindsay,M. Lindsay
+1627961,Brandon,Adair,67  ,,,,,0022600112,0022600112,Brandon Adair,B. Adair
+1193,Michael,Smith,38  ,,,,,0022600115,0022600115,Michael Smith,M. Smith
+2003,Pat,Fraher,26  ,,,,,0022600115,0022600115,Pat Fraher,P. Fraher
+202049,Ben,Taylor,46  ,,,,,0022600115,0022600115,Ben Taylor,B. Taylor
+1148,James,Capers,19  ,,,,,0022600116,0022600116,James Capers,J. Capers
+1626301,Jason,Goldenberg,35  ,,,,,0022600116,0022600116,Jason Goldenberg,J. Goldenberg
+1628171,Brandon,Schwab,49  ,,,,,0022600116,0022600116,Brandon Schwab,B. Schwab
+101283,Brian,Forte,45  ,,,,,0022600113,0022600113,Brian Forte,B. Forte
+204059,Tyler,Ford,39  ,,,,,0022600113,0022600113,Tyler Ford,T. Ford
+1628484,Dannica,Baroody,89  ,,,,,0022600113,0022600113,Dannica Baroody,D. Baroody
+203593,Justin,Van Duyne,64  ,,,,,0022600108,0022600108,Justin Van Duyne,J. Van Duyne
+204058,Gediminas,Petraitis,50  ,,,,,0022600108,0022600108,Gediminas Petraitis,G. Petraitis
+1627526,Matt,Kallio,53  ,,,,,0022600108,0022600108,Matt Kallio,M. Kallio
+202007,Nick,Buchert,3   ,,,,,0022600107,0022600107,Nick Buchert,N. Buchert
+202056,CJ,Washington,12  ,,,,,0022600107,0022600107,CJ Washington,C. Washington
+1627534,Andy,Nagy,18  ,,,,,0022600107,0022600107,Andy Nagy,A. Nagy
+1151,Sean,Corbin,33  ,,,,,0022600111,0022600111,Sean Corbin,S. Corbin
+2002,Derrick,Collins,11  ,,,,,0022600111,0022600111,Derrick Collins,D. Collins
+1626300,Ray,Acosta,54  ,,,,,0022600111,0022600111,Ray Acosta,R. Acosta
+202058,James,Williams,60  ,,,,,0022600104,0022600104,James Williams,J. Williams
+1627541,Natalie,Sago,9   ,,,,,0022600104,0022600104,Natalie Sago,N. Sago
+1628481,Simone,Jelks,81  ,,,,,0022600104,0022600104,Simone Jelks,S. Jelks
+203592,Dedric,Taylor,21  ,,,,,0022600106,0022600106,Dedric Taylor,D. Taylor
+204059,Tyler,Ford,39  ,,,,,0022600106,0022600106,Tyler Ford,T. Ford
+1628480,Robert,Hussey,85  ,,,,,0022600106,0022600106,Robert Hussey,R. Hussey
+202026,Karl,Lane,77  ,,,,,0022600109,0022600109,Karl Lane,K. Lane
+202027,Tre,Maddox,23  ,,,,,0022600109,0022600109,Tre Maddox,T. Maddox
+1627963,Phenizee,Ransom,70  ,,,,,0022600109,0022600109,Phenizee Ransom,P. Ransom
+1162,Scott,Foster,48  ,,,,,0022600110,0022600110,Scott Foster,S. Foster
+1628951,John,Butler,30  ,,,,,0022600110,0022600110,John Butler,J. Butler
+1630879,Nate,Cearley,84  ,,,,,0022600110,0022600110,Nate Cearley,N. Cearley
+2004,Courtney,Kirkland,61  ,,,,,0022600105,0022600105,Courtney Kirkland,C. Kirkland
+200833,Eric,Dalen,37  ,,,,,0022600105,0022600105,Eric Dalen,E. Dalen
+1627529,Suyash,Mehta,82  ,,,,,0022600105,0022600105,Suyash Mehta,S. Mehta
+1830,Marc,Davis,8   ,,,,,0022600097,0022600097,Marc Davis,M. Davis
+1627964,Jonathan,Sterling,17  ,,,,,0022600097,0022600097,Jonathan Sterling,J. Sterling
+1629175,Brent,Haskill,92  ,,,,,0022600097,0022600097,Brent Haskill,B. Haskill
+1146,Tony,Brothers,25  ,,,,,0022600098,0022600098,Tony Brothers,T. Brothers
+201245,Marat,Kogut,32  ,,,,,0022600098,0022600098,Marat Kogut,M. Kogut
+202037,J.T.,Orr,72  ,,,,,0022600098,0022600098,J.T. Orr,J. Orr
+2882,Sean,Wright,4   ,,,,,0022600008,0022600008,Sean Wright,S. Wright
+101283,Brian,Forte,45  ,,,,,0022600008,0022600008,Brian Forte,B. Forte
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600008,0022600008,Sha'Rae Mitchell,S. Mitchell
+2003,Pat,Fraher,26  ,,,,,0022600095,0022600095,Pat Fraher,P. Fraher
+201638,Brent,Barnaky,36  ,,,,,0022600095,0022600095,Brent Barnaky,B. Barnaky
+1627524,Nate,Green,41  ,,,,,0022600095,0022600095,Nate Green,N. Green
+200834,Mark,Lindsay,29  ,,,,,0022600101,0022600101,Mark Lindsay,M. Lindsay
+202035,Brett,Nansel,44  ,,,,,0022600101,0022600101,Brett Nansel,B. Nansel
+203054,Che,Flores,91  ,,,,,0022600101,0022600101,Che Flores,C. Flores
+1148,James,Capers,19  ,,,,,0022600100,0022600100,James Capers,J. Capers
+1201,Leon,Wood,40  ,,,,,0022600100,0022600100,Leon Wood,L. Wood
+1626300,Ray,Acosta,54  ,,,,,0022600100,0022600100,Ray Acosta,R. Acosta
+201639,Josh,Tiven,58  ,,,,,0022600096,0022600096,Josh Tiven,J. Tiven
+1626301,Jason,Goldenberg,35  ,,,,,0022600096,0022600096,Jason Goldenberg,J. Goldenberg
+1628954,Jenna,Schroeder,20  ,,,,,0022600096,0022600096,Jenna Schroeder,J. Schroeder
+201246,Kevin,Cutler,34  ,,,,,0022600009,0022600009,Kevin Cutler,K. Cutler
+1627961,Brandon,Adair,67  ,,,,,0022600009,0022600009,Brandon Adair,B. Adair
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022600009,0022600009,Ashley Moyer-Gleich,A. Moyer-Gleich
+1662,Bill,Kennedy,55  ,,,,,0022600102,0022600102,Bill Kennedy,B. Kennedy
+203591,Mitchell,Ervin,27  ,,,,,0022600102,0022600102,Mitchell Ervin,M. Ervin
+1628172,Evan,Scott,22  ,,,,,0022600102,0022600102,Evan Scott,E. Scott
+1155,JB,DeRosa,14  ,,,,,0022600103,0022600103,JB DeRosa,J. DeRosa
+1193,Michael,Smith,38  ,,,,,0022600103,0022600103,Michael Smith,M. Smith
+1628159,Mousa,Dagher,28  ,,,,,0022600103,0022600103,Mousa Dagher,M. Dagher
+2530,Ed,Malloy,7   ,,,,,0022600099,0022600099,Ed Malloy,E. Malloy
+202049,Ben,Taylor,46  ,,,,,0022600099,0022600099,Ben Taylor,B. Taylor
+1630886,Intae,Hwang,73  ,,,,,0022600099,0022600099,Intae Hwang,I. Hwang
+2715,Eric,Lewis,42  ,,,,,0022600094,0022600094,Eric Lewis,E. Lewis
+202041,Kevin,Scott,24  ,,,,,0022600094,0022600094,Kevin Scott,K. Scott
+1629183,Pat,O'Connell,90  ,,,,,0022600094,0022600094,Pat O'Connell,P. O'Connell
+200832,Curtis,Blair,74  ,,,,,0022600006,0022600006,Curtis Blair,C. Blair
+202056,CJ,Washington,12  ,,,,,0022600006,0022600006,CJ Washington,C. Washington
+1626302,Aaron,Smith,51  ,,,,,0022600006,0022600006,Aaron Smith,A. Smith
+1151,Sean,Corbin,33  ,,,,,0022600007,0022600007,Sean Corbin,S. Corbin
+2534,Zach,Zarba,15  ,,,,,0022600007,0022600007,Zach Zarba,Z. Zarba
+1628480,Robert,Hussey,85  ,,,,,0022600007,0022600007,Robert Hussey,R. Hussey
+1179,Rodney,Mott,71  ,,,,,0022600092,0022600092,Rodney Mott,R. Mott
+203591,Mitchell,Ervin,27  ,,,,,0022600092,0022600092,Mitchell Ervin,M. Ervin
+1628951,John,Butler,30  ,,,,,0022600092,0022600092,John Butler,J. Butler
+2004,Courtney,Kirkland,61  ,,,,,0022600088,0022600088,Courtney Kirkland,C. Kirkland
+1628171,Brandon,Schwab,49  ,,,,,0022600088,0022600088,Brandon Schwab,B. Schwab
+1629178,Sha'Rae,Mitchell,98  ,,,,,0022600088,0022600088,Sha'Rae Mitchell,S. Mitchell
+1162,Scott,Foster,48  ,,,,,0022600087,0022600087,Scott Foster,S. Foster
+203592,Dedric,Taylor,21  ,,,,,0022600087,0022600087,Dedric Taylor,D. Taylor
+1641518,Gina,Catanzariti,75  ,,,,,0022600087,0022600087,Gina Catanzariti,G. Catanzariti
+2715,Eric,Lewis,42  ,,,,,0022600090,0022600090,Eric Lewis,E. Lewis
+201246,Kevin,Cutler,34  ,,,,,0022600090,0022600090,Kevin Cutler,K. Cutler
+1626301,Jason,Goldenberg,35  ,,,,,0022600090,0022600090,Jason Goldenberg,J. Goldenberg
+202027,Tre,Maddox,23  ,,,,,0022600089,0022600089,Tre Maddox,T. Maddox
+1627534,Andy,Nagy,18  ,,,,,0022600089,0022600089,Andy Nagy,A. Nagy
+1628953,Ashley,Moyer-Gleich,13  ,,,,,0022600089,0022600089,Ashley Moyer-Gleich,A. Moyer-Gleich
+200834,Mark,Lindsay,29  ,,,,,0022600093,0022600093,Mark Lindsay,M. Lindsay
+202035,Brett,Nansel,44  ,,,,,0022600093,0022600093,Brett Nansel,B. Nansel
+1626300,Ray,Acosta,54  ,,,,,0022600093,0022600093,Ray Acosta,R. Acosta
+101284,John,Goble,10  ,,,,,0022600086,0022600086,John Goble,J. Goble
+202056,CJ,Washington,12  ,,,,,0022600086,0022600086,CJ Washington,C. Washington
+1627541,Natalie,Sago,9   ,,,,,0022600086,0022600086,Natalie Sago,N. Sago
+202058,James,Williams,60  ,,,,,0022600091,0022600091,James Williams,J. Williams
+204058,Gediminas,Petraitis,50  ,,,,,0022600091,0022600091,Gediminas Petraitis,G. Petraitis
+1628172,Evan,Scott,22  ,,,,,0022600091,0022600091,Evan Scott,E. Scott
+202007,Nick,Buchert,3   ,,,,,0022600004,0022600004,Nick Buchert,N. Buchert
+1627524,Nate,Green,41  ,,,,,0022600004,0022600004,Nate Green,N. Green
+1627964,Jonathan,Sterling,17  ,,,,,0022600004,0022600004,Jonathan Sterling,J. Sterling
+2003,Pat,Fraher,26  ,,,,,0022600085,0022600085,Pat Fraher,P. Fraher
+200833,Eric,Dalen,37  ,,,,,0022600085,0022600085,Eric Dalen,E. Dalen
+1628168,Jenna,Reneau,93  ,,,,,0022600085,0022600085,Jenna Reneau,J. Reneau
+1148,James,Capers,19  ,,,,,0022600005,0022600005,James Capers,J. Capers
+202053,Scott,Twardoski,52  ,,,,,0022600005,0022600005,Scott Twardoski,S. Twardoski
+1628159,Mousa,Dagher,28  ,,,,,0022600005,0022600005,Mousa Dagher,M. Dagher
+201639,Josh,Tiven,58  ,,,,,0022600002,0022600002,Josh Tiven,J. Tiven
+202901,Matt,Myers,43  ,,,,,0022600002,0022600002,Matt Myers,M. Myers
+203593,Justin,Van Duyne,64  ,,,,,0022600002,0022600002,Justin Van Duyne,J. Van Duyne
+101283,Brian,Forte,45  ,,,,,0022600003,0022600003,Brian Forte,B. Forte
+202037,J.T.,Orr,72  ,,,,,0022600003,0022600003,J.T. Orr,J. Orr
+202049,Ben,Taylor,46  ,,,,,0022600003,0022600003,Ben Taylor,B. Taylor
+2530,Ed,Malloy,7   ,,,,,0022600001,0022600001,Ed Malloy,E. Malloy
+202041,Kevin,Scott,24  ,,,,,0022600001,0022600001,Kevin Scott,K. Scott
+1626302,Aaron,Smith,51  ,,,,,0022600001,0022600001,Aaron Smith,A. Smith
